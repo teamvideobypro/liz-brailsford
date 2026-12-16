@@ -76,3 +76,22 @@ document.addEventListener('DOMContentLoaded', () => {
     revealTargets.forEach((el) => observer.observe(el));
   }
 });
+
+// 5. Testimonial Chevron Carousel
+document.addEventListener('DOMContentLoaded', () => {
+  const slides = document.querySelectorAll('.t-slide');
+  const dots = document.querySelectorAll('.t-dot');
+  const prevBtn = document.querySelector('.t-prev');
+  const nextBtn = document.querySelector('.t-next');
+  if (!slides.length || !prevBtn || !nextBtn) return;
+
+  let current = 0;
+  const showSlide = (idx) => {
+    current = (idx + slides.length) % slides.length;
+    slides.forEach((s, i) => s.classList.toggle('is-active', i === current));
+    dots.forEach((d, i) => d.classList.toggle('is-active', i === current));
+  };
+
+  prevBtn.addEventListener('click', () => showSlide(current - 1));
+  nextBtn.addEventListener('click', () => showSlide(current + 1));
+});

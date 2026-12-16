@@ -590,3 +590,49 @@ img { display: block; max-width: 100%; }
   .svc4-row-top { grid-template-columns: 1fr; }
   .svc4-row-bottom .svc4-card { flex: 1 1 100%; }
 }
+
+/* 3-Testimonial Chevron Carousel */
+.testimonial-carousel-wrap { max-width: 900px; }
+.testimonial-carousel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+.t-slides { flex: 1; min-width: 0; }
+.t-slide { display: none; }
+.t-slide.is-active { display: block; }
+.t-chevron {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(24, 61, 51, 0.25);
+  background: #FFFFFF;
+  color: #183D33;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+.t-chevron:hover {
+  background: #183D33;
+  color: #FFFFFF;
+}
+.t-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+.t-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(24, 61, 51, 0.22);
+}
+.t-dot.is-active { background: #183D33; }
