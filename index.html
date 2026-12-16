@@ -7,24 +7,25 @@
   <meta name="description" content="Liz Brailsford partners with high-performing executives and high-potential, mid-level leaders to sharpen their edge, navigate complexity, and drive lasting impact — for alignment in both life and career." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <header class="r7-header">
-    <div class="container r7-nav-inner">
-      <a href="#top" class="r7-brand">THE FURTHER COMPANY</a>
-      <nav class="r7-nav" aria-label="Primary Navigation">
-        <a href="#coaching" class="r7-nav-link">Coaching</a>
-        <a href="#services" class="r7-nav-link">Services</a>
-        <a href="#about" class="r7-nav-link">About</a>
-        <a href="#testimonials" class="r7-nav-link">Testimonials</a>
-        <a href="#contact" class="r7-nav-link">Contact</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <nav class="nav-left" aria-label="Primary Left">
+        <a href="#coaching" class="nav-link">Coaching</a>
+        <a href="#services" class="nav-link">Services</a>
       </nav>
-      <div class="r7-nav-actions">
-        <a href="#contact" class="r7-btn-dark-sm">Book Now</a>
+      <a href="#top" class="brand-mark" aria-label="The Further Company Home">
+        <span class="brand-name">THE FURTHER COMPANY</span>
+      </a>
+      <div class="nav-right">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="nav-link">Contact</a>
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
           <span class="menu-line"></span>
           <span class="menu-line"></span>
@@ -44,252 +45,225 @@
 
   <main id="main-content">
     <!-- 1. HERO / MAIN INTRODUCTION -->
-    <section class="r7-hero" id="top" aria-labelledby="hero-heading">
-      <div class="r7-hero-grid">
-        <div class="r7-hero-left">
-          <p class="r7-pill-tag">EXECUTIVE COACHING &bull; BASED IN CHARLOTTE, NC, USA &bull; PARTNER GLOBALLY</p>
-          <h1 id="hero-heading" class="r7-h1">Lead with clarity. Grow with purpose.</h1>
-          <p class="r7-hero-sub">
+    <section class="jm-hero" aria-labelledby="hero-heading">
+      <div class="container jm-hero-grid">
+        <div class="jm-hero-copy">
+          <p class="eyebrow">Executive Coaching &bull; Charlotte, NC &bull; Partner Globally</p>
+          <h1 id="hero-heading" class="jm-h1">
+            LEAD WITH CLARITY. GROW WITH PURPOSE.
+          </h1>
+          <p class="body-base">
             Liz Brailsford partners with high-performing executives and high-potential, mid-level leaders to sharpen their edge, navigate complexity, and drive lasting impact — for alignment in both life and career. In person and virtually.
           </p>
-          <div class="r7-hero-ctas">
-            <a href="#contact" class="r7-btn-light">Book Now &rarr;</a>
+          <div style="display:flex; flex-wrap:wrap; gap:1rem; margin-top:1.5rem;">
+            <a href="#services" class="btn-dark">Explore Services &rarr;</a>
+            <a href="#contact" class="btn-pill-outline">Book Now</a>
           </div>
         </div>
-        <div class="r7-hero-right">
-          <img src="assets/liz-portrait.jpg" alt="Liz Brailsford" class="r7-hero-img" />
+        <div class="jm-hero-media">
+          <img
+            src="assets/liz-portrait.jpg"
+            alt="Liz Brailsford, Founder of The Further Company"
+            class="jm-hero-img"
+            style="object-position: top center;"
+          />
         </div>
       </div>
     </section>
 
-    <!-- 2. THE COACHING -->
-    <section class="r7-section" id="coaching" aria-labelledby="coaching-heading">
-      <div class="container r7-two-col">
-        <div class="r7-media-rounded">
-          <img src="assets/liz-speaking.jpg" alt="Liz Brailsford executive coaching" class="cover-img" loading="lazy" />
+    <!-- 2. WHO I WORK WITH STRIP -->
+    <section class="featured-strip" id="who" aria-label="Who I Work With">
+      <div class="container featured-inner">
+        <p class="featured-label">Who I Work With</p>
+        <div class="featured-logos">
+          <span>C-Suite &amp; Senior Executives</span>
+          <span>High-Potential, Mid-Level Leaders</span>
+          <span>Team &amp; Group Coaching</span>
         </div>
-        <div>
+      </div>
+    </section>
+
+    <!-- 3. THE COACHING & SERVICES (3-CARD EDITORIAL GRID) -->
+    <section class="section" id="coaching" aria-labelledby="coaching-heading">
+      <div class="container">
+        <div class="coaching-top">
           <p class="eyebrow">The Coaching</p>
-          <h2 id="coaching-heading" class="r7-h2">Step back, take a breath, work authentically and with intention</h2>
-          <p class="r7-body">
-            My executive coaching and strategy practice is predominantly focused on supporting two critical groups: high-performing executives and high-potential, mid-level leaders. This work is completed in 1-1 or group settings, either individually or through organizations on behalf of their leaders, and virtually or in person.
-          </p>
-          <p class="r7-body">
-            My work centers on leaders navigating complexity—whether that involves a business challenge, sustained pressure, new roles or pivots, or the desire to operate at a higher level of effectiveness and intention.
+          <h2 id="coaching-heading" class="jm-h2">STEP BACK, TAKE A BREATH, WORK AUTHENTICALLY AND WITH INTENTION</h2>
+          <p class="body-base" style="max-width:720px; margin:0 auto;">
+            My executive coaching and strategy practice is predominantly focused on supporting high-performing executives and high-potential, mid-level leaders in 1-1 or group settings, virtually or in person.
           </p>
         </div>
-      </div>
-    </section>
-
-    <!-- 3. WHY THIS WORK MATTERS -->
-    <section class="r7-dark-band" id="why" aria-labelledby="why-heading">
-      <div class="container">
-        <div class="r7-centered-head" style="margin-bottom:2.5rem;">
-          <p class="eyebrow eyebrow--light">Why This Work Matters</p>
-          <h2 id="why-heading" class="r7-h2 r7-h2--light">What does this all mean?</h2>
-        </div>
-        <div class="r7-grid-2x2" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
-          <div class="r7-mini-card">
-            <p>
-              The context in which leaders are operating today is fundamentally different than it was even a decade ago. The environment is more complex, more visible, and more demanding. As a society and in this modern world of technology, we’re more exhausted and distracted than ever. We’re asked to do more with less resources and budget. We’re stretched thin while asked to perform at higher levels with even more hours. The world feels uncertain and polarization is high. Conjunctively, Boomer generational turnover is occurring, and both seasoned executives and high-potential, mid-level leaders are being slotted into positions for which they may not be fully prepared.
-            </p>
-          </div>
-          <div class="r7-mini-card">
-            <p style="margin-bottom:1rem;">
-              AI, now everywhere, cannot offer emotional intelligence; mutual trust; personalized insights; or deep good judgment and critical thinking skills. Coaching can and does.
-            </p>
-            <p>
-              Leaders are expected to guide teams and make decisions amid ambiguity and intense stress and pressure. The space to think deeply and make intentional, well-thought decisions has diminished—yet the consequences of those decisions have grown. It’s high-stakes and often isolating. Leaders need help.
-            </p>
-          </div>
+        <div class="coaching-cards" id="services">
+          <article class="c-card c-card--stone">
+            <div>
+              <h3 class="c-card-title">1-1 EXECUTIVE COACHING</h3>
+              <p class="body-base">Ongoing coaching engagements (weekly, biweekly, monthly) focused on leadership effectiveness, decision making, and goal setting. Includes Money Made Simple bonus module.</p>
+            </div>
+            <a href="#contact" class="btn-dark">Inquire</a>
+          </article>
+          <article class="c-card c-card--ivory">
+            <div>
+              <h3 class="c-card-title">ORGANIZATIONAL RETAINERS</h3>
+              <p class="body-base">Steady partnership for C-suite and senior leaders, leadership rotation programs for motivation and development, and specific events or trainings.</p>
+            </div>
+            <a href="#contact" class="btn-dark">Inquire</a>
+          </article>
+          <article class="c-card c-card--sage">
+            <div>
+              <h3 class="c-card-title">SOLOPRENEUR &amp; SHORT-TERM</h3>
+              <p class="body-base">1-1 coaching packages for service-based solopreneurs, plus project-based workshops, seminars, board meetings, and leadership retreats.</p>
+            </div>
+            <a href="#contact" class="btn-dark">Inquire</a>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 4. THE APPROACH -->
-    <section class="r7-section r7-stone" id="approach" aria-labelledby="approach-heading">
+    <!-- 4. SPEAKING & KEYNOTE (DARK FOREST BAND) -->
+    <section class="speaking-band" id="speaking" aria-labelledby="speaking-heading">
+      <div class="container speaking-inner">
+        <p class="eyebrow eyebrow--light">Speaking</p>
+        <h2 id="speaking-heading" class="jm-h2 jm-h2--light">
+          RESILIENCE, PERSEVERANCE &amp; LEADING THROUGH UNCERTAINTY
+        </h2>
+        <p class="speaking-sub">
+          Motivational talks, personal fulfillment, and a global perspective—customized to your conference, annual meeting, board meeting, or leadership retreat.
+        </p>
+        <a href="#contact" class="btn-light">Book Liz to Speak &rarr;</a>
+        <div class="speaking-stage-wrap">
+          <img
+            src="assets/liz-speaking.jpg"
+            alt="Liz Brailsford speaking"
+            class="cover-img"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. WHY THIS WORK MATTERS & THE APPROACH -->
+    <section class="section section-stone" id="approach" aria-labelledby="approach-heading">
       <div class="container">
-        <div class="r7-centered-head">
-          <p class="eyebrow">The Approach</p>
-          <h2 id="approach-heading" class="r7-h2">Coaching provides a steady, objective, and calming presence—helping leaders step out of reactivity and into intentional leadership.</h2>
-          <p class="r7-body">
-            My coaching is grounded, direct, and informed by real executive experience. I am a thought partner and provide a space that is both supportive and honest—where leaders can slow down enough to think clearly and safely, be challenged thoughtfully, and move forward with clarity and confidence. It’s practical, real-world work focused on helping clients lead effectively in complex environments, make decisions, navigate their difficulties, and create long-term progress. I help people build careers and lives that are both successful and sustainable.
+        <div class="approach-top">
+          <p class="eyebrow">Why This Work Matters &amp; The Approach</p>
+          <h2 id="approach-heading" class="jm-h2">
+            STEPPING OUT OF REACTIVITY AND INTO INTENTIONAL LEADERSHIP
+          </h2>
+          <p class="body-base">
+            AI cannot offer emotional intelligence, mutual trust, personalized insights, or deep good judgment. Coaching provides a steady, objective, and calming presence.
           </p>
         </div>
-        <div class="r7-grid-4">
-          <div class="r7-step-card">
-            <span class="r7-step-num">01</span>
-            <h3>Structured reflection &amp; accountability</h3>
+        <div class="approach-split">
+          <div class="approach-media">
+            <img
+              src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=85"
+              alt="Executive coaching dialogue"
+              class="cover-img"
+              loading="lazy"
+            />
           </div>
-          <div class="r7-step-card">
-            <span class="r7-step-num">02</span>
-            <h3>Direct, candid dialogue</h3>
-          </div>
-          <div class="r7-step-card">
-            <span class="r7-step-num">03</span>
-            <h3>Strategic thinking</h3>
-          </div>
-          <div class="r7-step-card">
-            <span class="r7-step-num">04</span>
-            <h3>A calm, grounded presence</h3>
-          </div>
+          <ul class="approach-checklist">
+            <li><strong>Structured Reflection &amp; Accountability</strong> — Slowing down enough to think clearly and safely.</li>
+            <li><strong>Direct, Candid Dialogue</strong> — Supportive and honest thought partnership informed by executive experience.</li>
+            <li><strong>Strategic Thinking</strong> — Navigating complexity, business challenges, and sustained pressure.</li>
+            <li><strong>A Calm, Grounded Presence</strong> — Building careers and lives that are both successful and sustainable.</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- 5. WHO I WORK WITH -->
-    <section class="r7-section" id="who" aria-labelledby="who-heading">
-      <div class="container">
-        <div class="r7-centered-head" style="margin-bottom:2rem;">
-          <p class="eyebrow">Who I Work With</p>
-          <h2 id="who-heading" class="r7-h2">Leadership partners</h2>
-        </div>
-        <div class="r7-grid-4" style="grid-template-columns: repeat(3, 1fr);">
-          <div class="r7-step-card"><h3>C-suite and senior executives</h3></div>
-          <div class="r7-step-card"><h3>High-potential, mid-level leaders</h3></div>
-          <div class="r7-step-card"><h3>Team and group coaching</h3></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. SERVICES (ALL 5 EXISTING SERVICES) -->
-    <section class="r7-section r7-stone" id="services" aria-labelledby="services-heading">
-      <div class="container">
-        <div class="r7-centered-head">
-          <p class="eyebrow">Services</p>
-          <h2 id="services-heading" class="r7-h2">Coaching built for the demands of leadership</h2>
-        </div>
-
-        <div class="r7-grid-2x2" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
-          <article class="r7-card">
-            <h3>1-1 Executive Coaching</h3>
-            <p>Ongoing coaching engagements. Weekly, biweekly, monthly sessions. Focused on leadership effectiveness, decision making, goal setting. Bonus module: Money Made Simple — A personal finance health check.</p>
-          </article>
-          <article class="r7-card">
-            <h3>Organizational Retainers</h3>
-            <p>Steady partnership for c-suite/senior leaders. Leadership rotation programs – for motivation, development, and learning. Specific events or trainings.</p>
-          </article>
-          <article class="r7-card">
-            <h3>Short-Term Engagement</h3>
-            <p>Project based. Workshops/seminars, Conferences, Board meetings, Annual meetings, Leadership retreats and trips.</p>
-          </article>
-          <article class="r7-card">
-            <h3>Speaking</h3>
-            <p>Resilience &amp; perseverance. Leading through uncertainty. Motivational talks. Personal fulfillment. A global perspective. Customized to need.</p>
-          </article>
-          <article class="r7-card">
-            <h3>Business Coaching for Solopreneurs</h3>
-            <p>1-1 coaching packages for high-achieving service-based solopreneurs. Strategic planning, accountability, confidence building. Tech and skill development, operational systems, automation help.</p>
-            <a href="#contact" class="text-link">Inquire &rarr;</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. ABOUT LIZ -->
-    <section class="r7-section" id="about" aria-labelledby="about-heading">
-      <div class="container r7-two-col">
-        <div class="r7-media-rounded">
-          <img src="assets/liz-portrait.jpg" alt="Liz Brailsford" class="cover-img" style="object-position: top center;" loading="lazy" />
-        </div>
-        <div>
+    <!-- 6. ABOUT LIZ (SAGE BAND + PORTRAIT) -->
+    <section class="meet-section" id="about" aria-labelledby="about-heading">
+      <div class="container meet-grid">
+        <div class="meet-card">
           <p class="eyebrow">About Liz</p>
-          <h2 id="about-heading" class="r7-h2">A trusted partner for leaders ready to level up</h2>
-          <p class="r7-body">
-            Liz Brailsford is an executive coach and strategic advisor who works with senior leaders navigating business challenges and transitions in career and life. With nearly 15 years of experience on senior leadership teams—including more than seven years in C-suite roles—she brings deep expertise in organizational strategy, leadership development, and working through complex transitions.
+          <h2 id="about-heading" class="jm-h2">A TRUSTED PARTNER FOR LEADERS READY TO LEVEL UP</h2>
+          <p class="body-base">
+            Liz Brailsford brings nearly 15 years of experience on senior leadership teams—including more than seven years in C-suite roles as President &amp; CEO of the World Affairs Council of Dallas/Fort Worth and COO of the World Affairs Councils of America.
           </p>
-          <p class="r7-body">
-            Liz has built her career across all sectors: for-profit, nonprofit, and public, helping organizations grow, adapt, and lead in dynamic environments. Most recently, she served as President &amp; CEO of the World Affairs Council of Dallas/Fort Worth, where she led the organization through a period of strategic growth and expanded regional impact. Prior to that, she served as Chief Operating Officer of the World Affairs Councils of America in Washington, DC.
+          <p class="body-base">
+            Certified by the Center for Executive Coaching, she holds an MPA from the University of Minnesota’s Humphrey School and a BA from the University of South Carolina.
           </p>
-          <p class="r7-body">
-            Earlier in her career, Liz held leadership and advisory roles across international development, global mobility, and government consulting, including USAID and work with multiple Fortune 500 and 1000 clients. Her experience began working for the Japanese government through the Japan Exchange &amp; Teaching (JET) Program, where she developed a lifelong commitment to people-to-people and cross-cultural engagement.
-          </p>
-          <p class="r7-body">
-            Liz is a certified executive, business, and career coach from the Center for Executive Coaching. She holds an MPA from the University of Minnesota’s Humphrey School and a BA from the University of South Carolina.
-          </p>
+          <a href="#contact" class="btn-dark">Connect With Liz &rarr;</a>
+        </div>
+        <div class="meet-media">
+          <img
+            src="assets/liz-portrait.jpg"
+            alt="Liz Brailsford"
+            class="cover-img"
+            style="object-position: top center;"
+            loading="lazy"
+          />
         </div>
       </div>
     </section>
 
-    <!-- 8. WHAT LEADERS SAY / IMPACT -->
-    <section class="r7-dark-band" id="testimonials" aria-labelledby="testimonials-heading">
-      <div class="container">
-        <div class="r7-centered-head">
-          <p class="eyebrow eyebrow--light">What Leaders Say</p>
-          <h2 id="testimonials-heading" class="r7-h2 r7-h2--light">Impact</h2>
-        </div>
-        <div class="r7-grid-2x2" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
-          <blockquote class="r7-mini-card" style="margin:0;">
-            <p style="margin-bottom:1rem;">“In every session, Liz was a brilliant listening board, asking probing questions that pushed me to clarify my vision and step into my full potential. She didn’t just help me set goals; she helped me see how to become a more proactive, visionary leader.”</p>
-            <footer><strong>— COO, Human Capital Consulting Firm</strong></footer>
-          </blockquote>
-          <blockquote class="r7-mini-card" style="margin:0;">
-            <p style="margin-bottom:1rem;">“Liz brings a rare combination of strategic insight, executive presence, emotional intelligence, and sound judgement to her work. She leads with a steady hand and a clear sense of purpose, and she has a remarkable ability to bring people together around important work.”</p>
-            <footer><strong>— Partner, Investment Advisory Firm</strong></footer>
-          </blockquote>
-          <blockquote class="r7-mini-card" style="margin:0;">
-            <p style="margin-bottom:1rem;">“I’ve had the privilege of working with Liz as a coach and mentor, and she is the kind of advisor who genuinely changes how you think and lead.”</p>
-            <footer><strong>— Programs Leader, Energy Sector</strong></footer>
-          </blockquote>
-        </div>
+    <!-- 7. WHAT LEADERS SAY / IMPACT -->
+    <section class="testimonial-band" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container testimonial-inner">
+        <p class="eyebrow">What Leaders Say</p>
+        <h2 id="testimonials-heading" class="jm-h2">IMPACT</h2>
+        <blockquote class="testimonial-quote">
+          “In every session, Liz was a brilliant listening board, asking probing questions that pushed me to clarify my vision and step into my full potential. She didn’t just help me set goals; she helped me see how to become a more proactive, visionary leader.”
+        </blockquote>
+        <p class="testimonial-cite"><strong>COO</strong> — Human Capital Consulting Firm</p>
       </div>
     </section>
 
-    <!-- 9. GET IN TOUCH / CONTACT -->
-    <section class="r7-section r7-stone" id="contact" aria-labelledby="contact-heading">
-      <div class="container r7-faq-grid">
-        <div>
-          <p class="eyebrow">Get In Touch</p>
-          <h2 id="contact-heading" class="r7-h2">Ready to take the next step?</h2>
-          <p class="r7-body">
-            Whether you're exploring coaching for the first time or looking for a new partner, I'd love to connect. Complimentary discovery sessions are available for prospective clients.
-          </p>
+    <!-- 8. GET IN TOUCH / CONTACT (DARK FOREST SPLIT) -->
+    <section class="final-cta-split" id="contact" aria-labelledby="contact-heading">
+      <div class="final-cta-copy">
+        <p class="eyebrow eyebrow--light">Get In Touch</p>
+        <h2 id="contact-heading" class="jm-h2 jm-h2--light">
+          READY TO TAKE THE NEXT STEP?
+        </h2>
+        <p class="speaking-sub" style="margin-left:0;">
+          Whether you're exploring coaching for the first time or looking for a new partner, I'd love to connect. Complimentary discovery sessions are available for prospective clients.
+        </p>
+        <div class="final-cta-btns">
+          <a href="about.html#contact" class="btn-light">Book a Discovery Session &rarr;</a>
         </div>
-        <form class="inquiry-form" id="inquiry-form" novalidate style="background:#FFFFFF; padding:2rem; border-radius:10px; border:1px solid rgba(24,61,51,0.12);">
-          <div class="form-row">
-            <label for="inquiry-name" class="form-label">Full Name</label>
-            <input type="text" id="inquiry-name" name="name" class="form-input" placeholder="Your name" required />
-          </div>
-          <div class="form-row">
-            <label for="inquiry-email" class="form-label">Email Address</label>
-            <input type="email" id="inquiry-email" name="email" class="form-input" placeholder="you@company.com" required />
-          </div>
-          <div class="form-row">
-            <label for="inquiry-message" class="form-label">Message</label>
-            <textarea id="inquiry-message" name="message" rows="4" class="form-input" placeholder="Tell us about what you are navigating..." required></textarea>
-          </div>
-          <button type="submit" class="r7-btn-dark-sm" style="width:100%; padding:0.875rem;">Send Inquiry</button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        </form>
+      </div>
+      <div class="final-cta-media">
+        <img
+          src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=85"
+          alt="Executive leadership workshop"
+          class="cover-img"
+          loading="lazy"
+        />
       </div>
     </section>
   </main>
 
-  <footer class="r7-footer">
-    <div class="container r7-footer-grid">
-      <div>
-        <p class="r7-brand">THE FURTHER COMPANY</p>
-        <p class="r7-footer-desc">Brailsford Executive Coaching &amp; Strategy</p>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-label">The Further Company</p>
+          <p class="footer-text">Brailsford Executive Coaching &amp; Strategy</p>
+          <p class="footer-text">Charlotte, NC &bull; Partner Globally</p>
+        </div>
+        <div>
+          <p class="footer-label">Explore</p>
+          <ul class="footer-list">
+            <li><a href="#coaching">Coaching</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-label">Connect</p>
+          <ul class="footer-list">
+            <li><a href="#contact">Book Now</a></li>
+            <li><a href="about.html#contact">Contact</a></li>
+          </ul>
+        </div>
       </div>
-      <div>
-        <p class="r7-footer-label">Explore</p>
-        <ul class="r7-footer-list">
-          <li><a href="#coaching">Coaching</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#testimonials">Testimonials</a></li>
-        </ul>
+      <div class="footer-signature" aria-hidden="true">THE FURTHER COMPANY</div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Brailsford Executive Coaching &amp; Strategy. All rights reserved.</span>
       </div>
-      <div>
-        <p class="r7-footer-label">Connect</p>
-        <ul class="r7-footer-list">
-          <li><a href="#contact">Book Now</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="container r7-footer-bottom">
-      <span>&copy; <span id="year">2026</span> Brailsford Executive Coaching &amp; Strategy. All rights reserved.</span>
     </div>
   </footer>
 
