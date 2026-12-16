@@ -344,3 +344,93 @@ img { display: block; max-width: 100%; }
 @media (max-width: 640px) {
   .r7-grid-4, .r7-mini-grid { grid-template-columns: 1fr; }
 }
+
+/* ==========================================================================
+   SERVICES SECTION (Dark Navy/Slate 3-over-2 Grid)
+   ========================================================================== */
+.services-dark {
+  background-color: #1E293B;
+  color: #FFFFFF;
+  padding-block: clamp(4.5rem, 7vw, 6.5rem);
+}
+
+.services-header-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem 2rem;
+  padding-bottom: 2.5rem;
+  margin-bottom: 3.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.services-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.25rem, 3.8vw, 3.25rem);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  margin: 0;
+  color: #FFFFFF;
+}
+
+.services-subtitle {
+  font-family: var(--font-heading);
+  font-size: clamp(1.25rem, 2vw, 1.625rem);
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0;
+}
+
+.services-row-top {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem 2.5rem;
+  margin-bottom: 3.5rem;
+}
+
+.services-row-bottom {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 360px));
+  justify-content: center;
+  gap: 3rem 3.5rem;
+}
+
+.service-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.service-icon {
+  color: #E5B84B;
+  margin-bottom: 1.125rem;
+}
+
+.service-name {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  text-align: center;
+  margin: 0 0 1rem;
+}
+
+.service-bullets {
+  width: 100%;
+  margin: 0;
+  padding-left: 1.25rem;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.service-bullets li {
+  margin-bottom: 0.45rem;
+}
+
+@media (max-width: 960px) {
+  .services-row-top,
+  .services-row-bottom {
+    grid-template-columns: 1fr;
+  }
+}
