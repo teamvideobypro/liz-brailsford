@@ -266,3 +266,81 @@ img { display: block; max-width: 100%; }
 @media (max-width: 640px) {
   .r6-process-cards { grid-template-columns: 1fr; }
 }
+
+/* ==========================================================================
+   R07 FOREST-GREEN & STONE EDITORIAL LAYOUT (The Further Company)
+   ========================================================================== */
+.r7-header { background: #FFFFFF; border-bottom: 1px solid rgba(24, 61, 51, 0.12); position: sticky; top: 0; z-index: 100; }
+.r7-nav-inner { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: 1rem; }
+.r7-brand { font-family: var(--font-heading); font-size: 1.25rem; font-weight: 600; letter-spacing: 0.08em; color: #183D33; }
+.r7-nav { display: flex; gap: 1.75rem; }
+.r7-nav-link { font-size: 0.875rem; font-weight: 500; color: #4A5552; }
+.r7-nav-link.is-active, .r7-nav-link:hover { color: #183D33; }
+.r7-nav-actions { display: flex; align-items: center; gap: 1rem; }
+.r7-btn-dark-sm { background: #183D33; color: #FFFFFF; padding: 0.625rem 1.25rem; border-radius: 999px; font-size: 0.8125rem; font-weight: 600; }
+
+.r7-hero { background: #183D33; color: #FFFFFF; }
+.r7-hero-grid { display: grid; grid-template-columns: 1fr 1fr; min-height: 560px; }
+.r7-hero-left { display: flex; flex-direction: column; justify-content: center; padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 5vw, 4.5rem); }
+.r7-pill-tag { display: inline-block; width: fit-content; background: rgba(255, 255, 255, 0.14); padding: 0.35rem 0.875rem; border-radius: 999px; font-size: 0.75rem; letter-spacing: 0.08em; margin: 0 0 1.25rem; }
+.r7-h1 { font-family: var(--font-heading); font-size: clamp(2.5rem, 4.4vw, 3.75rem); line-height: 1.08; margin: 0 0 1.25rem; }
+.r7-hero-sub { color: rgba(255, 255, 255, 0.86); max-width: 48ch; margin: 0 0 2rem; }
+.r7-btn-light { display: inline-block; background: #FFFFFF; color: #183D33; padding: 0.875rem 1.625rem; border-radius: 999px; font-size: 0.875rem; font-weight: 600; }
+.r7-hero-right { overflow: hidden; }
+.r7-hero-img { width: 100%; height: 100%; max-height: 620px; object-fit: cover; object-position: top center; }
+
+.r7-section { padding-block: clamp(4rem, 7vw, 6rem); background: #FFFFFF; }
+.r7-stone { background: #F5F4F0; }
+.r7-two-col { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 3.5rem; align-items: center; }
+.r7-media-rounded { aspect-ratio: 4 / 3; border-radius: 12px; overflow: hidden; }
+.r7-h2 { font-family: var(--font-heading); font-size: clamp(2rem, 3.2vw, 2.75rem); line-height: 1.12; margin: 0 0 1rem; color: #1C1B19; }
+.r7-h2--light { color: #FFFFFF; }
+.r7-body { color: #4A5552; margin: 0 0 1.25rem; }
+.r7-centered-head { text-align: center; max-width: 680px; margin: 0 auto 3rem; }
+
+.r7-grid-2x2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+.r7-card { background: #FFFFFF; border: 1px solid rgba(24, 61, 51, 0.12); border-radius: 10px; padding: 2rem; }
+.r7-card h3 { font-family: var(--font-heading); font-size: 1.5rem; margin: 0 0 0.75rem; }
+.r7-card p { color: #4A5552; margin: 0 0 1.25rem; }
+
+.r7-dark-band { background: #142B24; color: #FFFFFF; padding-block: clamp(4rem, 7vw, 6rem); }
+.r7-dark-sub { color: rgba(255, 255, 255, 0.84); margin: 0 0 2rem; }
+.r7-mini-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.r7-mini-card { background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 8px; padding: 1.25rem; }
+.r7-mini-card h3 { font-family: var(--font-heading); font-size: 1.25rem; margin: 0 0 0.4rem; }
+.r7-mini-card p { font-size: 0.875rem; color: rgba(255, 255, 255, 0.8); margin: 0; }
+
+.r7-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
+.r7-step-card { background: #F5F4F0; border: 1px solid rgba(24, 61, 51, 0.12); border-radius: 10px; padding: 1.5rem; }
+.r7-step-num { display: inline-block; font-size: 0.75rem; font-weight: 600; color: #183D33; margin-bottom: 0.75rem; }
+.r7-step-card h3 { font-family: var(--font-heading); font-size: 1.25rem; margin: 0 0 0.5rem; }
+.r7-step-card p { font-size: 0.875rem; color: #4A5552; margin: 0; }
+
+.r7-faq-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 3rem; align-items: start; }
+.r7-faq-cta-box { background: #183D33; color: #FFFFFF; border-radius: 10px; padding: 2rem; margin-top: 1.5rem; }
+.r7-faq-cta-box h3 { font-family: var(--font-heading); font-size: 1.5rem; margin: 0 0 0.5rem; }
+.r7-faq-cta-box p { font-size: 0.875rem; color: rgba(255, 255, 255, 0.82); margin: 0 0 1.25rem; }
+.r7-faq-list { display: grid; gap: 1rem; }
+.r7-faq-item { background: #FFFFFF; border: 1px solid rgba(24, 61, 51, 0.12); border-radius: 8px; padding: 1.5rem; }
+.r7-faq-item h3 { font-family: var(--font-heading); font-size: 1.25rem; margin: 0 0 0.4rem; }
+.r7-faq-item p { font-size: 0.9375rem; color: #4A5552; margin: 0; }
+
+.r7-final-banner { background: #183D33; color: #FFFFFF; padding-block: 4rem; text-align: center; }
+.r7-final-inner { display: flex; flex-direction: column; align-items: center; gap: 1.5rem; }
+
+.r7-footer { background: #FFFFFF; border-top: 1px solid rgba(24, 61, 51, 0.12); padding: 3.5rem 0 2rem; color: #1C1B19; }
+.r7-footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 2.5rem; padding-bottom: 2.5rem; border-bottom: 1px solid rgba(24, 61, 51, 0.12); }
+.r7-footer-desc { font-size: 0.875rem; color: #4A5552; margin: 0.5rem 0 0; }
+.r7-footer-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5552; margin: 0 0 0.75rem; }
+.r7-footer-list { list-style: none; padding: 0; margin: 0; font-size: 0.875rem; }
+.r7-footer-list li { margin-bottom: 0.4rem; }
+.r7-footer-bottom { padding-top: 1.5rem; font-size: 0.75rem; color: #4A5552; }
+
+@media (max-width: 960px) {
+  .r7-nav, .r7-btn-dark-sm { display: none; }
+  .r7-hero-grid, .r7-two-col, .r7-grid-2x2, .r7-faq-grid, .r7-footer-grid { grid-template-columns: 1fr; }
+  .r7-grid-4 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .r7-grid-4, .r7-mini-grid { grid-template-columns: 1fr; }
+}
