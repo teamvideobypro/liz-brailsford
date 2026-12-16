@@ -7,287 +7,217 @@
   <meta name="description" content="The Further Company partners with mid-market businesses, nonprofits, senior executives, HR teams, and event organizers through executive coaching, leadership development, and keynote speaking." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <nav class="nav-left" aria-label="Primary Left">
-        <a href="index.html" class="nav-link is-active">Home</a>
-        <a href="coaching.html" class="nav-link">Executive Coaching</a>
-      </nav>
-      <a href="index.html" class="brand-mark" aria-label="The Further Company Home">
-        <span class="brand-name">THE FURTHER COMPANY</span>
-      </a>
-      <div class="nav-right">
-        <a href="speaking.html" class="nav-link">Speaking &amp; Programs</a>
-        <a href="about.html" class="nav-link">About &amp; Contact</a>
-        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+  <!-- 1. FLOATING HEADER + FULL-BLEED HERO (R06 Layout) -->
+  <section class="r6-hero" aria-labelledby="hero-heading">
+    <header class="r6-header">
+      <div class="container r6-nav-bar">
+        <a href="index.html" class="r6-brand">THE FURTHER COMPANY</a>
+        <nav class="r6-nav" aria-label="Primary Navigation">
+          <a href="index.html" class="r6-nav-link is-active">Home</a>
+          <a href="coaching.html" class="r6-nav-link">Executive Coaching</a>
+          <a href="speaking.html" class="r6-nav-link">Speaking &amp; Programs</a>
+          <a href="about.html" class="r6-nav-link">About &amp; Contact</a>
+        </nav>
+        <button type="button" class="menu-toggle r6-menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
           <span class="menu-line"></span>
           <span class="menu-line"></span>
         </button>
       </div>
+      <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+        <nav class="mobile-nav" aria-label="Mobile Navigation">
+          <a href="index.html" class="mobile-nav-link">Home</a>
+          <a href="coaching.html" class="mobile-nav-link">Executive Coaching</a>
+          <a href="speaking.html" class="mobile-nav-link">Speaking &amp; Programs</a>
+          <a href="about.html" class="mobile-nav-link">About &amp; Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="container r6-hero-grid">
+      <div class="r6-hero-copy">
+        <h1 id="hero-heading" class="r6-h1">Helping executives and organizations go further.</h1>
+        <p class="r6-hero-sub">
+          The Further Company partners with leaders and organizations through executive coaching, leadership development, and motivational speaking—strengthening authentic leadership and driving meaningful business outcomes.
+        </p>
+        <div class="r6-hero-ctas">
+          <a href="#services" class="r6-btn-primary">Explore Our Services</a>
+          <a href="about.html#contact" class="r6-btn-ghost">Start a Conversation</a>
+        </div>
+      </div>
+      <div class="r6-hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=85"
+          alt="Liz Brailsford, Founder of The Further Company"
+          class="r6-hero-img"
+        />
+      </div>
     </div>
-    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-      <nav class="mobile-nav" aria-label="Mobile Navigation">
-        <a href="index.html" class="mobile-nav-link">Home</a>
-        <a href="coaching.html" class="mobile-nav-link">Executive Coaching</a>
-        <a href="speaking.html" class="mobile-nav-link">Speaking &amp; Programs</a>
-        <a href="about.html" class="mobile-nav-link">About &amp; Contact</a>
-      </nav>
-    </div>
-  </header>
+  </section>
 
   <main id="main-content">
-    <!-- SECTION 01 — HERO / MAIN BRAND INTRODUCTION -->
-    <section class="jm-hero" aria-labelledby="hero-heading">
-      <div class="container jm-hero-grid">
-        <div class="jm-hero-copy">
-          <p class="eyebrow">The Further Company &bull; Liz Brailsford</p>
-          <h1 id="hero-heading" class="jm-h1">
-            HELPING EXECUTIVES AND ORGANIZATIONS GO FURTHER.
-          </h1>
-          <p class="body-base">
-            The Further Company partners with leaders and organizations through executive coaching, leadership development, and motivational speaking—strengthening authentic leadership and driving meaningful business outcomes.
+    <!-- 2. ASYMMETRIC BENTO SERVICES GRID (R06 Layout) -->
+    <section class="r6-section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="r6-split-header">
+          <h2 id="services-heading" class="r6-h2">Outcome-focused leadership solutions</h2>
+          <p class="r6-body">
+            We partner with mid-market companies ($10M–$1B), nonprofits, senior executives, HR teams, and event organizers—focused on business outcomes rather than hourly coaching.
           </p>
-          <div class="hero-ctas" style="display:flex; flex-wrap:wrap; gap:1rem; margin-top:1.5rem;">
-            <a href="#coaching" class="btn-dark">Explore Our Services &rarr;</a>
-            <a href="#contact" class="btn-pill-outline">Start a Conversation</a>
+        </div>
+
+        <div class="r6-bento">
+          <a href="coaching.html" class="r6-bento-card r6-bento-tall">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85" alt="Executive and Team Coaching" class="cover-img" loading="lazy" />
+            <div class="r6-bento-overlay">
+              <h3>Executive &amp; Team Coaching</h3>
+              <span>6- &amp; 12-Month Packages &rarr;</span>
+            </div>
+          </a>
+          <div class="r6-bento-stack">
+            <a href="speaking.html" class="r6-bento-card r6-bento-short">
+              <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=900&q=85" alt="Speaking and Keynotes" class="cover-img" loading="lazy" />
+              <div class="r6-bento-overlay">
+                <h3>Speaking &amp; Keynotes</h3>
+                <span>Conferences &amp; Annual Meetings &rarr;</span>
+              </div>
+            </a>
+            <a href="speaking.html#programs" class="r6-bento-card r6-bento-short">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=85" alt="Leadership Workshops and Retreats" class="cover-img" loading="lazy" />
+              <div class="r6-bento-overlay">
+                <h3>Workshops &amp; Retreats</h3>
+                <span>Half-Day to Three-Day Programs &rarr;</span>
+              </div>
+            </a>
           </div>
         </div>
-        <div class="jm-hero-media">
-          <img
-            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=85"
-            alt="Liz Brailsford, Founder of The Further Company"
-            class="jm-hero-img"
-          />
-        </div>
       </div>
     </section>
 
-    <!-- SECTION 02 — WHO WE HELP -->
-    <section class="featured-strip" id="who-we-help" aria-label="Who We Help">
-      <div class="container featured-inner">
-        <p class="featured-label">Who We Help</p>
-        <div class="featured-logos">
-          <span>Mid-Market Businesses ($10M–$1B)</span>
-          <span>Mid-to-Large Nonprofits</span>
-          <span>Senior Executives &amp; HR Teams</span>
-          <span>Event &amp; Conference Organizers</span>
-        </div>
-        <p class="body-base" style="max-width:680px; margin:1rem auto 0; font-size:0.875rem;">
-          Primary focus on corporate and nonprofit leadership teams, while also supporting individual executives seeking dedicated advisory.
-        </p>
+    <!-- 3. FULL-WIDTH ACCENT BANNER (R06 Layout) -->
+    <section class="r6-banner" aria-label="Customized Solutions">
+      <div class="container r6-banner-inner">
+        <p class="r6-banner-text">Need customized coaching or leadership programs?</p>
+        <a href="about.html#contact" class="r6-btn-light">Start a Conversation &rarr;</a>
       </div>
     </section>
 
-    <!-- SECTION 03 — EXECUTIVE & TEAM COACHING -->
-    <section class="section" id="coaching" aria-labelledby="coaching-heading">
-      <div class="container">
-        <div class="coaching-top">
-          <p class="eyebrow">Executive &amp; Team Coaching</p>
-          <h2 id="coaching-heading" class="jm-h2">OUTCOME-FOCUSED COACHING SOLUTIONS</h2>
-          <p class="body-base" style="max-width:680px; margin:0 auto;">
-            We partner with organizations on business outcomes, team effectiveness, and authentic leadership—not hourly coaching.
+    <!-- 4. WHO WE HELP SPLIT (R06 Layout) -->
+    <section class="r6-section" aria-labelledby="who-heading">
+      <div class="container r6-two-col">
+        <div class="r6-media-box">
+          <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=85" alt="Senior executives collaborating" class="cover-img" loading="lazy" />
+        </div>
+        <div>
+          <h2 id="who-heading" class="r6-h2">Built for organizations and senior leaders</h2>
+          <p class="r6-body">
+            The Further Company serves mid-market businesses, mid-to-large nonprofits, senior executives, HR and organizational development teams, and conference organizers—while also supporting individual executives.
           </p>
-        </div>
-        <div class="coaching-cards">
-          <article class="c-card c-card--stone">
-            <div>
-              <h3 class="c-card-title">INDIVIDUAL EXECUTIVE COACHING</h3>
-              <p class="body-base">Confidential 1:1 advisory for senior leaders navigating expanded scope, promotions, and pivotal business decisions.</p>
-            </div>
-            <a href="coaching.html" class="btn-dark">Explore Executive Coaching</a>
-          </article>
-          <article class="c-card c-card--ivory">
-            <div>
-              <h3 class="c-card-title">TEAM COACHING</h3>
-              <p class="body-base">Structured alignment for leadership teams addressing culture friction, interpersonal dynamics, and shared execution.</p>
-            </div>
-            <a href="coaching.html" class="btn-dark">Explore Executive Coaching</a>
-          </article>
-          <article class="c-card c-card--sage">
-            <div>
-              <h3 class="c-card-title">6- &amp; 12-MONTH PACKAGES</h3>
-              <p class="body-base">Dedicated six-month and twelve-month engagements built for sustained leadership growth and organizational impact.</p>
-            </div>
-            <a href="coaching.html" class="btn-dark">Explore Executive Coaching</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 04 — SPEAKING & KEYNOTE -->
-    <section class="speaking-band" id="speaking" aria-labelledby="speaking-heading">
-      <div class="container speaking-inner">
-        <p class="eyebrow eyebrow--light">Speaking &amp; Keynote</p>
-        <h2 id="speaking-heading" class="jm-h2 jm-h2--light">
-          ENERGIZING KEYNOTES FOR CONFERENCES &amp; ORGANIZATIONS
-        </h2>
-        <p class="speaking-sub">
-          Designed for conference organizers, event departments, HR teams, annual meetings, and leadership retreats—leaving audiences energized, inspired, motivated, determined, enlightened, and impressed.
-        </p>
-        <a href="speaking.html" class="btn-light">Speaking Inquiries &rarr;</a>
-        <div class="speaking-stage-wrap">
-          <img
-            src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=1100&q=85"
-            alt="Keynote speaking on stage"
-            class="cover-img"
-            loading="lazy"
-          />
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 05 — LEADERSHIP WORKSHOPS & DEVELOPMENT RETREATS -->
-    <section class="section section-stone" id="workshops" aria-labelledby="workshops-heading">
-      <div class="container">
-        <div class="coaching-top">
-          <p class="eyebrow">Leadership Development</p>
-          <h2 id="workshops-heading" class="jm-h2">WORKSHOPS &amp; DEVELOPMENT RETREATS</h2>
-          <p class="body-base" style="max-width:680px; margin:0 auto;">
-            Structured leadership development programs tailored for senior teams, HR initiatives, and organizational offsites.
-          </p>
-        </div>
-        <div class="coaching-cards" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
-          <article class="c-card c-card--ivory">
-            <h3 class="c-card-title">HALF-DAY PROGRAMS</h3>
-            <p class="body-base">Focused leadership sessions for executive teams and departmental offsites.</p>
-          </article>
-          <article class="c-card c-card--ivory">
-            <h3 class="c-card-title">ONE-DAY PROGRAMS</h3>
-            <p class="body-base">Full-day interactive workshops built around team alignment and leadership clarity.</p>
-          </article>
-          <article class="c-card c-card--ivory">
-            <h3 class="c-card-title">TWO-DAY PROGRAMS</h3>
-            <p class="body-base">Deep-dive leadership retreats for senior teams navigating growth or transition.</p>
-          </article>
-          <article class="c-card c-card--ivory">
-            <h3 class="c-card-title">THREE-DAY PROGRAMS</h3>
-            <p class="body-base">Comprehensive multi-day retreats for organizational development and executive alignment.</p>
-          </article>
-        </div>
-        <div style="text-align:center; margin-top:2.5rem;">
-          <a href="speaking.html#programs" class="btn-dark">Discuss a Leadership Program &rarr;</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 06 — CHALLENGES WE HELP LEADERS OVERCOME -->
-    <section class="section" id="challenges" aria-labelledby="challenges-heading">
-      <div class="container">
-        <div class="approach-top">
-          <p class="eyebrow">Challenges We Address</p>
-          <h2 id="challenges-heading" class="jm-h2">SOLVING REAL LEADERSHIP CHALLENGES</h2>
-        </div>
-        <div class="approach-split">
-          <div class="approach-media">
-            <img
-              src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=85"
-              alt="Executive leadership alignment"
-              class="cover-img"
-              loading="lazy"
-            />
-          </div>
-          <ul class="approach-checklist">
-            <li><strong>Feeling Stuck or Stalled Promotions</strong> — Breaking through plateaus to step into senior leadership.</li>
-            <li><strong>Team Culture &amp; Interpersonal Issues</strong> — Restoring trust, cohesion, and productive collaboration.</li>
-            <li><strong>Burnout &amp; Overwhelm</strong> — Rebuilding sustainable focus and executive capacity.</li>
-            <li><strong>Difficult Employees &amp; Conversations</strong> — Navigating high-stakes feedback with clarity and composure.</li>
-            <li><strong>Unexpected Exits, Transitions &amp; Pivots</strong> — Leading steadily through organizational change.</li>
-            <li><strong>Unclear Purpose &amp; Authentic Leadership</strong> — Aligning personal conviction with business direction.</li>
+          <ul class="r6-check-list">
+            <li>Individual Executive Coaching &amp; Team Coaching</li>
+            <li>Six-Month &amp; Twelve-Month Coaching Packages</li>
+            <li>Half-Day, One-Day, Two-Day &amp; Three-Day Retreats</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 07 — ABOUT LIZ & THE FURTHER COMPANY -->
-    <section class="meet-section" id="about" aria-labelledby="about-heading">
-      <div class="container meet-grid">
-        <div class="meet-card">
-          <p class="eyebrow">About Liz &amp; The Further Company</p>
-          <h2 id="about-heading" class="jm-h2">A CHEERLEADER HELPING LEADERS GO FURTHER</h2>
-          <p class="body-base">
-            Liz Brailsford has always valued continuous learning and personal growth, and she is energized by helping people become the best representation of themselves.
+    <!-- 5. FULL-BLEED ABOUT LIZ BAND (R06 Layout) -->
+    <section class="r6-story-band" aria-labelledby="about-heading">
+      <div class="container r6-story-inner">
+        <div>
+          <h2 id="about-heading" class="r6-h2 r6-h2--light">About Liz &amp; The Further Company</h2>
+          <p class="r6-story-copy">
+            Liz Brailsford has always valued continuous learning and helping people become the best representation of themselves. Described by those around her as a cheerleader who helps others go further, she founded The Further Company to help executives realize their highest potential.
           </p>
-          <p class="body-base">
-            Those around her have long described her as a cheerleader who helps others go further—a personal philosophy that inspired the name and purpose of The Further Company: helping executives and leaders realize their highest potential.
-          </p>
-          <a href="about.html" class="btn-dark">Learn More About Liz &rarr;</a>
         </div>
-        <div class="meet-media">
-          <img
-            src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=900&q=85"
-            alt="Liz Brailsford"
-            class="cover-img"
-            loading="lazy"
-          />
+        <a href="about.html" class="r6-btn-light">Learn More About Liz &rarr;</a>
+      </div>
+    </section>
+
+    <!-- 6. 2x2 CHALLENGES GRID ON ACCENT BAND (R06 "Our Process" Layout) -->
+    <section class="r6-process-band" aria-labelledby="challenges-heading">
+      <div class="container r6-process-grid">
+        <div>
+          <h2 id="challenges-heading" class="r6-h2 r6-h2--light">Challenges we help leaders overcome</h2>
+          <p class="r6-story-copy">
+            Connecting executive coaching, speaking, and leadership development directly to the realities senior teams face.
+          </p>
+          <a href="coaching.html" class="r6-btn-light" style="margin-top:1.5rem;">Explore Coaching</a>
+        </div>
+        <div class="r6-process-cards">
+          <div class="r6-process-card">
+            <span class="r6-num">01.</span>
+            <h3>Stalled Growth &amp; Promotions</h3>
+            <p>Moving past career plateaus and stepping into expanded executive scope.</p>
+          </div>
+          <div class="r6-process-card">
+            <span class="r6-num">02.</span>
+            <h3>Team Culture &amp; Conflict</h3>
+            <p>Resolving interpersonal friction, difficult employees, and tough conversations.</p>
+          </div>
+          <div class="r6-process-card">
+            <span class="r6-num">03.</span>
+            <h3>Burnout &amp; Overwhelm</h3>
+            <p>Restoring sustainable focus, clarity, and leadership capacity.</p>
+          </div>
+          <div class="r6-process-card">
+            <span class="r6-num">04.</span>
+            <h3>Transitions &amp; Purpose</h3>
+            <p>Navigating unexpected exits, business pivots, and authentic leadership.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 08 — CONTACT / BOOKING CTA -->
-    <section class="final-cta-split" id="contact" aria-labelledby="contact-heading">
-      <div class="final-cta-copy">
-        <p class="eyebrow eyebrow--light">Inquiries &amp; Booking</p>
-        <h2 id="contact-heading" class="jm-h2 jm-h2--light">
-          PARTNER WITH THE FURTHER COMPANY
-        </h2>
-        <p class="speaking-sub" style="margin-left:0;">
-          Whether you are an organization exploring executive coaching and leadership development, or an event or HR team booking Liz for a speaking engagement, we welcome your inquiry.
-        </p>
-        <div class="final-cta-btns">
-          <a href="about.html#contact" class="btn-light">Coaching &amp; Program Inquiry &rarr;</a>
-          <a href="about.html#contact" class="btn-outline-light">Speaking Inquiry</a>
-        </div>
-      </div>
-      <div class="final-cta-media">
-        <img
-          src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=85"
-          alt="Executive leadership workshop"
-          class="cover-img"
-          loading="lazy"
-        />
+    <!-- 7. FINAL CTA BANNER (R06 Layout) -->
+    <section class="r6-banner" aria-label="Ready to Partner">
+      <div class="container r6-banner-inner">
+        <p class="r6-banner-text">Ready to equip your leadership team or book Liz to speak?</p>
+        <a href="about.html#contact" class="r6-btn-light">Get in Touch &rarr;</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <p class="footer-label">The Further Company</p>
-          <p class="footer-text">Executive Coaching &amp; Keynote Speaking</p>
-          <p class="footer-text"><a href="about.html#contact">Schedule a Consultation</a></p>
-        </div>
-        <div>
-          <p class="footer-label">Navigation</p>
-          <ul class="footer-list">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="coaching.html">Executive Coaching</a></li>
-            <li><a href="speaking.html">Speaking &amp; Programs</a></li>
-            <li><a href="about.html">About &amp; Contact</a></li>
-          </ul>
-        </div>
-        <div>
-          <p class="footer-label">Services</p>
-          <ul class="footer-list">
-            <li><a href="coaching.html">6- &amp; 12-Month Coaching</a></li>
-            <li><a href="speaking.html">Keynote Speaking</a></li>
-            <li><a href="speaking.html#programs">Workshops &amp; Retreats</a></li>
-          </ul>
-        </div>
+  <!-- 8. DARK 4-COLUMN FOOTER (R06 Layout) -->
+  <footer class="r6-footer">
+    <div class="container r6-footer-grid">
+      <div>
+        <p class="r6-footer-brand">THE FURTHER COMPANY</p>
+        <p class="r6-footer-desc">Executive Coaching, Leadership Development &amp; Keynote Speaking.</p>
       </div>
-      <div class="footer-signature" aria-hidden="true">THE FURTHER COMPANY</div>
-      <div class="footer-bottom">
-        <span>&copy; <span id="year">2026</span> The Further Company. All rights reserved.</span>
-        <div class="footer-legal">
-          <a href="about.html#contact">Contact</a>
-        </div>
+      <div>
+        <p class="r6-footer-label">Navigation</p>
+        <ul class="r6-footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="coaching.html">Executive Coaching</a></li>
+          <li><a href="speaking.html">Speaking &amp; Programs</a></li>
+          <li><a href="about.html">About &amp; Contact</a></li>
+        </ul>
       </div>
+      <div>
+        <p class="r6-footer-label">Services</p>
+        <ul class="r6-footer-list">
+          <li><a href="coaching.html">6- &amp; 12-Month Coaching</a></li>
+          <li><a href="speaking.html">Keynote Speaking</a></li>
+          <li><a href="speaking.html#programs">Workshops &amp; Retreats</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="r6-footer-label">Inquiries</p>
+        <ul class="r6-footer-list">
+          <li><a href="about.html#contact">Coaching Inquiry</a></li>
+          <li><a href="about.html#contact">Speaking Inquiry</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container r6-footer-bottom">
+      <span>&copy; <span id="year">2026</span> The Further Company. All rights reserved.</span>
     </div>
   </footer>
 
