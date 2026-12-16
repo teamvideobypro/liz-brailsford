@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About &amp; Contact | The Further Company</title>
+  <meta name="description" content="Learn about Liz Brailsford and The Further Company, and inquire about executive coaching, team development, or keynote speaking." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <nav class="nav-left" aria-label="Primary Left">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="coaching.html" class="nav-link">Executive Coaching</a>
+      </nav>
+      <a href="index.html" class="brand-mark" aria-label="The Further Company Home">
+        <span class="brand-name">THE FURTHER COMPANY</span>
+      </a>
+      <div class="nav-right">
+        <a href="speaking.html" class="nav-link">Speaking &amp; Programs</a>
+        <a href="about.html" class="nav-link is-active">About &amp; Contact</a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="coaching.html" class="mobile-nav-link">Executive Coaching</a>
+        <a href="speaking.html" class="mobile-nav-link">Speaking &amp; Programs</a>
+        <a href="about.html" class="mobile-nav-link">About &amp; Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="meet-section" aria-labelledby="about-page-heading">
+      <div class="container meet-grid">
+        <div class="meet-card">
+          <p class="eyebrow">About The Further Company</p>
+          <h1 id="about-page-heading" class="jm-h1">LIZ BRAILSFORD &amp; THE FURTHER COMPANY</h1>
+          <p class="body-base">
+            The Further Company exists to help executives, senior leaders, and teams reach their highest potential, strengthen authentic leadership, and overcome complex business challenges.
+          </p>
+          <p class="body-base">
+            Working primarily with mid-market businesses, nonprofits, HR departments, and event organizers, Liz Brailsford delivers solutions that leave leaders energized, inspired, and determined.
+          </p>
+        </div>
+        <div class="meet-media">
+          <img
+            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=85"
+            alt="Liz Brailsford"
+            class="cover-img"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="coaching-top">
+          <p class="eyebrow">Contact &amp; Inquiries</p>
+          <h2 id="contact-heading" class="jm-h2">START A CONVERSATION</h2>
+        </div>
+        <form class="inquiry-form" id="inquiry-form" novalidate style="max-width: 680px; margin: 0 auto;">
+          <div class="form-row">
+            <label for="inquiry-name" class="form-label">Full Name</label>
+            <input type="text" id="inquiry-name" name="name" class="form-input" placeholder="Your name" required />
+          </div>
+          <div class="form-row">
+            <label for="inquiry-email" class="form-label">Email Address</label>
+            <input type="email" id="inquiry-email" name="email" class="form-input" placeholder="you@company.com" required />
+          </div>
+          <div class="form-row">
+            <label for="inquiry-type" class="form-label">Inquiry Type</label>
+            <select id="inquiry-type" name="type" class="form-input">
+              <option value="coaching">Executive Coaching (6- or 12-Month)</option>
+              <option value="team">Team Coaching</option>
+              <option value="speaking">Keynote Speaking</option>
+              <option value="program">Workshops &amp; Retreats (Half-Day to 3-Day)</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="inquiry-message" class="form-label">Message</label>
+            <textarea id="inquiry-message" name="message" rows="4" class="form-input" placeholder="Tell us about your organization, goals, or upcoming event..." required></textarea>
+          </div>
+          <button type="submit" class="btn-dark" style="width: 100%;">Send Inquiry</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-label">The Further Company</p>
+          <p class="footer-text">Executive Coaching &amp; Keynote Speaking</p>
+          <p class="footer-text"><a href="about.html#contact">Schedule a Consultation</a></p>
+        </div>
+        <div>
+          <p class="footer-label">Navigation</p>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="coaching.html">Executive Coaching</a></li>
+            <li><a href="speaking.html">Speaking &amp; Programs</a></li>
+            <li><a href="about.html">About &amp; Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-label">Services</p>
+          <ul class="footer-list">
+            <li><a href="coaching.html">6- &amp; 12-Month Coaching</a></li>
+            <li><a href="speaking.html">Keynote Speaking</a></li>
+            <li><a href="speaking.html#programs">Workshops &amp; Retreats</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-signature" aria-hidden="true">THE FURTHER COMPANY</div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> The Further Company. All rights reserved.</span>
+        <div class="footer-legal"><a href="about.html#contact">Contact</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
