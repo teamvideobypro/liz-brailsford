@@ -434,3 +434,117 @@ img { display: block; max-width: 100%; }
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+   SERVICES 4-CARD LIGHT LAYOUT (Mint Badge + Numbered Cards)
+   ========================================================================== */
+.svc4-section {
+  background: #FFFFFF;
+  padding-block: clamp(4.5rem, 7vw, 6.5rem);
+}
+.svc4-header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 3.5rem;
+}
+.svc4-eyebrow {
+  font-size: 0.75rem;
+  color: #5A6460;
+  margin: 0 0 0.75rem;
+}
+.svc4-h2 {
+  font-family: var(--font-body);
+  font-size: clamp(2rem, 3.4vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.15;
+  color: #111815;
+  margin: 0 0 1rem;
+}
+.svc4-sub {
+  font-size: 0.9375rem;
+  color: #5A6460;
+  margin: 0 0 1.75rem;
+}
+.svc4-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #113D2E;
+  color: #FFFFFF;
+  padding: 0.5rem 0.5rem 0.5rem 1.25rem;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.svc4-cta-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  background: #B8EBD0;
+  color: #113D2E;
+  border-radius: 7px;
+}
+.svc4-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+.svc4-card {
+  background: #FFFFFF;
+  border: 1px solid #E6E9E7;
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+.svc4-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+.svc4-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: #C2F0D8;
+  color: #113D2E;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.svc4-num {
+  font-size: 1.75rem;
+  font-weight: 500;
+  color: #D8DDDA;
+  line-height: 1;
+}
+.svc4-card-title {
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: #111815;
+  margin: 0 0 0.625rem;
+}
+.svc4-card-body {
+  font-size: 0.875rem;
+  color: #5A6460;
+  line-height: 1.55;
+  margin: 0 0 1.5rem;
+  flex-grow: 1;
+}
+.svc4-card-foot {
+  padding-top: 0.875rem;
+  border-top: 1px solid #E6E9E7;
+  font-size: 0.75rem;
+  color: #5A6460;
+}
+
+@media (max-width: 960px) {
+  .svc4-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .svc4-grid { grid-template-columns: 1fr; }
+}
