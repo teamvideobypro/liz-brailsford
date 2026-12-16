@@ -551,3 +551,17 @@ img { display: block; max-width: 100%; }
 @media (max-width: 640px) {
   .svc4-grid--five { grid-template-columns: 1fr; }
 }
+
+/* Approach Checklist Typography & Height Balance */
+.approach-checklist li {
+  padding-block: 1.5rem;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+.approach-checklist li strong {
+  display: block;
+  font-size: 1.3125rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 0.35rem;
+}
