@@ -565,3 +565,28 @@ img { display: block; max-width: 100%; }
   color: var(--text-dark);
   margin-bottom: 0.35rem;
 }
+
+/* 3-over-2 Centered Service Cards (No empty 6th slot) */
+.svc4-row-top {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.svc4-row-bottom {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+}
+.svc4-row-bottom .svc4-card {
+  flex: 0 1 calc(33.333% - 0.85rem);
+}
+@media (max-width: 960px) {
+  .svc4-row-top { grid-template-columns: repeat(2, 1fr); }
+  .svc4-row-bottom { flex-wrap: wrap; }
+  .svc4-row-bottom .svc4-card { flex: 1 1 calc(50% - 0.625rem); }
+}
+@media (max-width: 640px) {
+  .svc4-row-top { grid-template-columns: 1fr; }
+  .svc4-row-bottom .svc4-card { flex: 1 1 100%; }
+}
