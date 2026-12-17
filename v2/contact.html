@@ -3,71 +3,60 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact &amp; Booking | The Further Company</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231A362D'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='28' font-weight='600'%3EFC%3C/text%3E%3C/svg%3E" />
+  <title>Contact (v2) | The Further Company</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Oswald:wght@500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/v2/v2.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="v2.css" />
 </head>
 <body>
   <header class="v2-header">
-    <div class="v2-container v2-nav-inner">
+    <div class="v2-nav-bar">
       <a href="/v2/index.html" class="v2-brand">THE FURTHER COMPANY</a>
-      <nav class="v2-nav" aria-label="Primary Navigation">
-        <a href="/v2/index.html" class="v2-nav-link">Home</a>
-        <a href="/v2/about.html" class="v2-nav-link">About</a>
-        <a href="/v2/services.html" class="v2-nav-link">Services</a>
-        <a href="/v2/speaking.html" class="v2-nav-link">Speaking</a>
-        <a href="/v2/contact.html" class="v2-nav-link is-active">Contact</a>
+      <nav class="v2-nav" aria-label="V2 Navigation">
+        <a href="/v2/index.html">Home</a>
+        <a href="/v2/about.html">About</a>
+        <a href="/v2/services.html">Services</a>
+        <a href="/v2/speaking.html">Speaking</a>
+        <a href="/v2/contact.html" class="is-active">Contact</a>
       </nav>
-      <a href="/v2/contact.html#booking" class="v2-cta-pill">Book a Consultation</a>
+      <a href="/v2/contact.html#booking" class="v2-nav-cta">Book a Consultation</a>
     </div>
   </header>
-
-  <main>
-    <section class="v2-section v2-section-alabaster" id="booking">
+  <main style="padding-top:3rem;">
+    <section class="v2-section" id="booking">
       <div class="v2-container">
-        <div style="text-align:center; max-width:700px; margin:0 auto 3rem;">
-          <span class="v2-tagline">The Further Company &bull; A human accelerator company. Go further.</span>
-          <h1 class="v2-h1">START A CONVERSATION</h1>
-        </div>
+        <p class="v2-eyebrow">Contact &amp; Booking</p>
+        <h1 class="v2-h2" style="margin-bottom:2rem;">Start a conversation.</h1>
         <div class="v2-form-grid">
-          <div class="v2-form-box">
-            <h2 class="v2-h2" style="font-size:28px;">BOOK A DISCOVERY SESSION</h2>
+          <div class="v2-card-white">
+            <h3>Book a Discovery Session</h3>
             <p style="color:var(--v2-muted);">Complimentary discovery sessions are available for CEOs, C-suite executives, HR leaders, and event organizers.</p>
-            <div style="background:var(--v2-alabaster); border:1px solid var(--v2-border); padding:2.5rem 1.5rem; text-align:center; margin-top:1.5rem;">
-              <p style="font-weight:600; margin:0 0 0.5rem;">Booking calendar embed – to be added</p>
-              <p style="color:var(--v2-muted); margin:0;">Embed Liz’s existing HoneyBook / Acuity / Squarespace Scheduling calendar block here.</p>
+            <div style="background:var(--v2-stone); padding:2rem; border-radius:10px; text-align:center;">
+              <strong>Booking calendar embed – to be added</strong>
             </div>
           </div>
-          <form class="v2-form-box" novalidate>
-            <h2 class="v2-h2" style="font-size:28px;">SEND AN INQUIRY</h2>
+          <form class="v2-card-white" onsubmit="event.preventDefault(); this.querySelector('.v2-status').textContent='Thank you. Your inquiry has been received.'; this.reset();">
+            <h3>Send an Inquiry</h3>
             <input type="text" class="v2-input" placeholder="Full Name" required />
             <input type="email" class="v2-input" placeholder="Email Address" required />
-            <select class="v2-input">
-              <option>1-on-1 Executive Coaching (6- or 12-Month)</option>
-              <option>Team Coaching &amp; Leadership Workshops</option>
-              <option>Keynote Speaking (Board / Annual Retreat)</option>
-            </select>
-            <textarea rows="4" class="v2-input" placeholder="Tell us about your organization, goals, or upcoming event..." required></textarea>
-            <button type="submit" class="v2-btn-primary" style="width:100%;">Send Inquiry</button>
+            <textarea rows="4" class="v2-input" placeholder="Tell us about your organization or event..." required></textarea>
+            <button type="submit" class="v2-btn-dark" style="width:100%;">Send Inquiry</button>
+            <p class="v2-status" style="margin:0.75rem 0 0; font-size:14px; color:var(--v2-forest);"></p>
           </form>
         </div>
       </div>
     </section>
   </main>
-
   <footer class="v2-footer">
     <div class="v2-container">
-      <div class="v2-footer-creds">
-        Executive Coaching Certification &amp; Credential ID: [Insert Credential #] &bull; Charlotte, NC &bull; liz@thefurthercompany.com
+      <div class="v2-footer-grid">
+        <div><p class="v2-eyebrow">The Further Company</p><p>A human accelerator company. Go further.</p><p style="font-size:14px; color:rgba(255,255,255,0.75);">Liz Brailsford — Founder, Principal &amp; Keynote Speaker<br />Charlotte, NC &bull; Partner Globally<br />liz@thefurthercompany.com &bull; [Phone – to be provided by Liz]</p></div>
+        <div><p class="v2-eyebrow">Navigation</p><p><a href="/v2/index.html">Home</a><br /><a href="/v2/about.html">About</a><br /><a href="/v2/services.html">Services</a><br /><a href="/v2/speaking.html">Speaking</a><br /><a href="/v2/contact.html">Contact</a></p></div>
+        <div><p class="v2-eyebrow">Credentials</p><p style="font-size:14px; color:rgba(255,255,255,0.75);">[Certification number – to be provided by Liz]<br /><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></p></div>
       </div>
       <div class="v2-footer-sig" aria-hidden="true">THE FURTHER COMPANY</div>
-      <div class="v2-footer-bottom">
-        <span>&copy; 2026 The Further Company. All rights reserved.</span>
-        <a href="/v2/contact.html">Contact</a>
-      </div>
+      <div class="v2-footer-bottom"><span>&copy; 2026 The Further Company. All rights reserved.</span><a href="/v2/contact.html">Contact</a></div>
     </div>
   </footer>
 </body>
