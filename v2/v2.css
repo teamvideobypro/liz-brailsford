@@ -11,7 +11,7 @@
   --v2-amber: #D98A2B;
   --v2-muted: #525956;
   --v2-border: rgba(30, 34, 33, 0.14);
-  --v2-font-display: 'Oswald', 'Arial Narrow', sans-serif;
+  --v2-font-display: 'Plus Jakarta Sans', 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
   --v2-font-body: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
@@ -40,8 +40,8 @@ img { display: block; max-width: 100%; }
 .v2-hero-scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(26,54,45,0.35) 0%, rgba(30,34,33,0.9) 100%); }
 .v2-hero-content { position: relative; z-index: 2; max-width: 760px; }
 .v2-tagline { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; border-bottom: 2px solid var(--v2-amber); padding-bottom: 4px; margin-bottom: 1rem; }
-.v2-h1 { font-family: var(--v2-font-display); font-size: clamp(2.75rem, 6vw, 4.75rem); font-weight: 600; line-height: 1.02; text-transform: uppercase; margin: 0 0 1.25rem; }
-.v2-h2 { font-family: var(--v2-font-display); font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 600; line-height: 1.06; text-transform: uppercase; margin: 0 0 1rem; }
+.v2-h1 { font-family: var(--v2-font-display); font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.06; margin: 0 0 1.25rem; }
+.v2-h2 { font-family: var(--v2-font-display); font-size: clamp(1.875rem, 3.4vw, 2.75rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; margin: 0 0 1rem; }
 .v2-btn-row { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.75rem; }
 .v2-btn-primary { background: var(--v2-forest); color: var(--v2-white); padding: 0.9rem 1.75rem; border-radius: 4px; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; border: 1px solid var(--v2-forest); display: inline-block; }
 .v2-btn-primary:hover { border-color: var(--v2-amber); }
