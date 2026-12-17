@@ -230,3 +230,14 @@ img { display: block; max-width: 100%; }
 .faq-item summary::after { content: '+'; font-size: 22px; color: var(--accent); }
 .faq-item[open] summary::after { content: '−'; }
 .faq-item p { margin: 1rem 0 0; }
+
+/* Editorial Numbered Markers (01 / 02 / 03) */
+.editorial-num {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
