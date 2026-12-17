@@ -13,7 +13,7 @@
   --text-light: #FFFFFF;
   --accent: #D98A2B;
   --border-hairline: rgba(30, 34, 33, 0.14);
-  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-heading: 'Plus Jakarta Sans', 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
   --container-max: 1200px;
 }
@@ -41,9 +41,9 @@ img { display: block; max-width: 100%; }
 /* Strict Global Typography Scale (H1: 60px, H2: 44px, H3: 24px, Body: 16px, Button: 14px) */
 .jm-h1, .jm-h2, .c-card-title {
   font-family: var(--font-heading);
-  font-weight: 500;
-  text-transform: uppercase;
-  line-height: 1.12;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
   margin: 0 0 1.25rem;
 }
 .jm-h1 { font-size: 60px; }
@@ -58,8 +58,8 @@ img { display: block; max-width: 100%; }
 /* Buttons (14px, Square/Sharp Corners) */
 .btn-dark, .btn-light, .btn-outline-light, .btn-secondary-white {
   display: inline-flex; align-items: center; justify-content: center;
-  padding: 0.875rem 1.75rem; font-family: var(--font-body); font-size: 14px; font-weight: 600; letter-spacing: 0.04em;
-  border: 1px solid transparent; border-radius: 0; cursor: pointer; transition: all 200ms ease;
+  padding: 0.875rem 1.75rem; font-family: var(--font-body); font-size: 14px; font-weight: 600; letter-spacing: 0.02em;
+  border: 1px solid transparent; border-radius: 6px; cursor: pointer; transition: all 200ms ease;
 }
 .btn-dark { background: var(--text-dark); color: var(--text-light); }
 .accent-rule {
@@ -132,7 +132,7 @@ img { display: block; max-width: 100%; }
 /* Square-Cornered Cards */
 .coaching-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; }
 .coaching-cards--two { grid-template-columns: repeat(2, 1fr); }
-.c-card { padding: 2.5rem 2rem; border: 1px solid var(--border-hairline); border-radius: 0; display: flex; flex-direction: column; justify-content: space-between; }
+.c-card { padding: 2.5rem 2rem; border: 1px solid var(--border-hairline); border-radius: 6px; display: flex; flex-direction: column; justify-content: space-between; }
 .c-card--stone { background: var(--bg-stone); }
 .c-card--ivory { background: #FFFFFF; }
 .c-card--sage { background: var(--bg-sage); }
