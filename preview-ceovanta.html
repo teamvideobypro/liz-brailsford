@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Further Company | Ceovanta-Style Preview — Liz Brailsford</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F5F4F0;
+      --white: #FFFFFF;
+      --forest: #1A362D;
+      --charcoal: #1E2221;
+      --amber: #D98A2B;
+      --muted: #525956;
+      --border: rgba(30, 34, 33, 0.12);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg); color: var(--charcoal); font-size: 16px; line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1200px; margin: 0 auto; padding-inline: 1.5rem; }
+
+    /* Floating Pill Header */
+    .cv-header { position: sticky; top: 14px; z-index: 100; padding-inline: 1.5rem; }
+    .cv-nav-bar {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      background: rgba(26, 54, 45, 0.92); backdrop-filter: blur(12px); color: #FFF;
+      border-radius: 10px; padding: 0.75rem 1.25rem;
+    }
+    .cv-brand { font-weight: 700; font-size: 15px; letter-spacing: 0.04em; }
+    .cv-links { display: flex; gap: 1.75rem; font-size: 14px; color: rgba(255,255,255,0.82); }
+    .cv-links a:hover { color: #FFF; }
+    .cv-btn-amber { background: var(--amber); color: #161A18; padding: 0.6rem 1.15rem; border-radius: 6px; font-size: 14px; font-weight: 600; }
+
+    /* Full-Bleed Hero */
+    .cv-hero { position: relative; min-height: 80vh; display: flex; align-items: flex-end; padding-block: 5rem; background: var(--forest); color: #FFF; overflow: hidden; margin-top: -64px; }
+    .cv-hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+    .cv-hero-grad { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(26,54,45,0.22) 0%, rgba(22,34,46,0.9) 100%); }
+    .cv-hero-inner { position: relative; z-index: 2; max-width: 680px; }
+    .cv-h1 { font-size: clamp(2.5rem, 4.8vw, 4rem); font-weight: 600; letter-spacing: -0.025em; line-height: 1.06; margin: 0 0 1.25rem; }
+    .cv-btn-white { background: #FFF; color: var(--charcoal); padding: 0.85rem 1.5rem; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; }
+    .cv-btn-ghost { background: transparent; color: #FFF; border: 1px solid rgba(255,255,255,0.4); padding: 0.85rem 1.5rem; border-radius: 6px; font-size: 14px; font-weight: 600; display: inline-block; }
+
+    /* Sections */
+    .cv-sec { padding-block: 5rem; }
+    .cv-h2 { font-size: clamp(2rem, 3.2vw, 2.75rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.12; margin: 0 0 1rem; }
+    .cv-eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--amber); margin: 0 0 0.75rem; }
+
+    /* 4-Column Numbered Band */
+    .cv-four-band { background: var(--forest); color: #FFF; padding-block: 5rem; }
+    .cv-four-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1.5rem; padding-bottom: 2rem; margin-bottom: 3rem; border-bottom: 1px solid rgba(255,255,255,0.16); }
+    .cv-four-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+    .cv-num { font-size: 34px; font-weight: 700; color: var(--amber); display: block; margin-bottom: 0.75rem; }
+
+    /* 3-Column Cards */
+    .cv-cards-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2.5rem; }
+    .cv-card { background: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 2rem; }
+    .cv-card h3 { font-size: 20px; font-weight: 600; margin: 0 0 0.75rem; }
+
+    /* Split Photo + Checklist */
+    .cv-split { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 3.5rem; align-items: center; }
+    .cv-photo { width: 100%; aspect-ratio: 4/3; object-fit: cover; object-position: top center; border-radius: 8px; }
+    .cv-list { list-style: none; padding: 0; margin: 1.5rem 0 0; }
+    .cv-list li { padding-block: 0.9rem; border-bottom: 1px solid var(--border); }
+
+    /* Split FAQ */
+    .cv-faq-split { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 3rem; align-items: start; }
+    .cv-faq-item { background: var(--white); border: 1px solid var(--border); border-radius: 6px; padding: 1.25rem 1.5rem; margin-bottom: 0.75rem; }
+    .cv-faq-item summary { font-weight: 600; cursor: pointer; list-style: none; display: flex; justify-content: space-between; }
+    .cv-faq-item p { margin: 0.75rem 0 0; color: var(--muted); }
+
+    /* Rounded CTA Card */
+    .cv-cta-card { background: var(--forest); color: #FFF; border-radius: 12px; padding: 4.5rem 2rem; text-align: center; }
+
+    /* Footer */
+    .cv-footer { padding: 4rem 0 2rem; border-top: 1px solid var(--border); }
+    .cv-footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 2rem; padding-bottom: 2.5rem; }
+    .cv-footer a { display: block; margin-bottom: 0.4rem; color: var(--muted); font-size: 14px; }
+    .cv-watermark { font-size: clamp(2.5rem, 8.5vw, 6.5rem); font-weight: 700; letter-spacing: -0.03em; text-align: center; color: rgba(30,34,33,0.08); line-height: 1; padding-block: 1rem; }
+
+    @media (max-width: 960px) {
+      .cv-links { display: none; }
+      .cv-four-grid, .cv-cards-3, .cv-split, .cv-faq-split, .cv-footer-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="cv-header">
+    <div class="cv-nav-bar">
+      <a href="index.html" class="cv-brand">THE FURTHER COMPANY</a>
+      <nav class="cv-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="speaking.html">Speaking</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html#booking" class="cv-btn-amber">Book a Consultation</a>
+    </div>
+  </header>
+
+  <section class="cv-hero">
+    <img src="assets/liz-portrait.jpg" alt="Liz Brailsford" class="cv-hero-bg" />
+    <div class="cv-hero-grad"></div>
+    <div class="container">
+      <div class="cv-hero-inner">
+        <p class="cv-eyebrow">A human accelerator company. Go further.</p>
+        <h1 class="cv-h1">The room changes when your leaders do.</h1>
+        <p style="color:rgba(255,255,255,0.88); margin:0 0 2rem;">
+          <strong>Liz Brailsford — Founder, Principal &amp; Keynote Speaker.</strong><br />
+          Partnering with CEOs, C-suite executives, high-potential senior leaders, and HR teams at mid-market companies ($10M–$1B) and nonprofits.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:0.875rem;">
+          <a href="contact.html#booking" class="cv-btn-white">Book a Consultation &rarr;</a>
+          <a href="services.html" class="cv-btn-ghost">Explore Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cv-four-band">
+    <div class="container">
+      <div class="cv-four-head">
+        <div>
+          <p class="cv-eyebrow">How We Work</p>
+          <h2 class="cv-h2" style="color:#FFF; margin:0;">Four moves. One meaningful shift.</h2>
+        </div>
+        <a href="services.html" class="cv-btn-amber">Explore Coaching &rarr;</a>
+      </div>
+      <div class="cv-four-grid">
+        <div>
+          <span class="cv-num">01</span>
+          <h3 style="margin:0 0 0.5rem;">Clarity</h3>
+          <p style="color:rgba(255,255,255,0.8); margin:0;">Drawing authentic answers out of leaders rather than handing over external consulting playbooks.</p>
+        </div>
+        <div>
+          <span class="cv-num">02</span>
+          <h3 style="margin:0 0 0.5rem;">Alignment</h3>
+          <p style="color:rgba(255,255,255,0.8); margin:0;">Resolving team culture friction, interpersonal dynamics, and difficult employee conversations.</p>
+        </div>
+        <div>
+          <span class="cv-num">03</span>
+          <h3 style="margin:0 0 0.5rem;">Resilience</h3>
+          <p style="color:rgba(255,255,255,0.8); margin:0;">Moving senior leaders beyond burnout and overwhelm into sustainable high performance.</p>
+        </div>
+        <div>
+          <span class="cv-num">04</span>
+          <h3 style="margin:0 0 0.5rem;">Outcomes</h3>
+          <p style="color:rgba(255,255,255,0.8); margin:0;">6-month and 12-month engagements built around measurable business bottom-line results.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cv-sec">
+    <div class="container">
+      <p class="cv-eyebrow">Core Offerings</p>
+      <h2 class="cv-h2">Support for the next stage of leadership.</h2>
+      <div class="cv-cards-3">
+        <div class="cv-card">
+          <h3>1-on-1 Executive Coaching</h3>
+          <p style="color:var(--muted);">6-month and 12-month packages for CEOs, C-suite executives, and high-potential senior leaders navigating growth and pivots.</p>
+        </div>
+        <div class="cv-card">
+          <h3>Team Coaching &amp; Workshops</h3>
+          <p style="color:var(--muted);">Structured team coaching and half-day to 3-day leadership development workshops for HR leaders and executive teams.</p>
+        </div>
+        <div class="cv-card">
+          <h3>Keynote Speaking</h3>
+          <p style="color:var(--muted);">45–60 minute keynotes for board retreats, annual retreats, conferences, and leadership events.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cv-sec" style="background:#FFFFFF;">
+    <div class="container cv-split">
+      <img src="assets/liz-speaking.jpg" alt="Liz Brailsford" class="cv-photo" />
+      <div>
+        <p class="cv-eyebrow">Founder, Principal &amp; Keynote Speaker</p>
+        <h2 class="cv-h2">Experience with a human perspective.</h2>
+        <p style="color:var(--muted);">
+          Liz Brailsford brings nearly 15 years of senior leadership experience—including more than seven years in C-suite roles—helping executives become the best representation of themselves.
+        </p>
+        <ul class="cv-list">
+          <li><strong>Mid-Market &amp; Nonprofits</strong> — $10M–$1B companies and medium-to-large nonprofits.</li>
+          <li><strong>Coaching vs. Consulting</strong> — Drawing answers out of leaders for lasting capability.</li>
+          <li><strong>Charlotte, NC</strong> — Based in Charlotte, partnering globally.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="cv-sec" id="faq">
+    <div class="container cv-faq-split">
+      <div>
+        <p class="cv-eyebrow">FAQ</p>
+        <h2 class="cv-h2">A few things worth knowing.</h2>
+        <a href="contact.html#booking" class="cv-btn-amber" style="display:inline-block; margin-top:1rem;">Book a Consultation</a>
+      </div>
+      <div>
+        <details class="cv-faq-item" open>
+          <summary>What is the difference between Executive Coaching and Consulting?</summary>
+          <p>Unlike traditional consulting that prescribes external reports, our executive coaching draws authentic answers out of leaders to build internal capability and measurable business outcomes.</p>
+        </details>
+        <details class="cv-faq-item">
+          <summary>Who are your ideal clients and organizations?</summary>
+          <p>Mid-market companies ($10M–$1B), medium-to-large nonprofits, CEOs, C-suite executives, high-potential senior leaders, and HR or event leaders.</p>
+        </details>
+        <details class="cv-faq-item">
+          <summary>How are your coaching engagements structured?</summary>
+          <p>Outcome-focused 6-month and 12-month 1-on-1 packages, Team Coaching, and half-day to 3-day Leadership Workshops &amp; Retreats.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cv-sec" style="padding-top:0;">
+    <div class="container">
+      <div class="cv-cta-card">
+        <p class="cv-eyebrow">Get In Touch</p>
+        <h2 class="cv-h2" style="color:#FFF;">Make your next move intentional.</h2>
+        <p style="color:rgba(255,255,255,0.85); max-width:52ch; margin:0 auto 2rem;">
+          Book a complimentary discovery consultation with Liz Brailsford — Founder, Principal &amp; Keynote Speaker.
+        </p>
+        <a href="contact.html#booking" class="cv-btn-amber" style="display:inline-block;">Book a Consultation &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="cv-footer">
+    <div class="container cv-footer-grid">
+      <div>
+        <strong style="display:block; margin-bottom:0.5rem;">THE FURTHER COMPANY</strong>
+        <p style="font-size:14px; color:var(--muted); margin:0;">A human accelerator company. Go further.</p>
+      </div>
+      <div>
+        <strong style="display:block; margin-bottom:0.5rem; font-size:13px;">Navigation</strong>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="speaking.html">Speaking</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <strong style="display:block; margin-bottom:0.5rem; font-size:13px;">Location</strong>
+        <p style="font-size:14px; color:var(--muted); margin:0;">Charlotte, NC &bull; Partner Globally</p>
+      </div>
+      <div>
+        <strong style="display:block; margin-bottom:0.5rem; font-size:13px;">Credentials</strong>
+        <p style="font-size:14px; color:var(--muted); margin:0;">Executive Coaching Certification &amp; Credential ID: [Insert Credential #]</p>
+      </div>
+    </div>
+    <div class="cv-watermark" aria-hidden="true">THE FURTHER COMPANY</div>
+    <div class="container" style="font-size:13px; color:var(--muted);">&copy; 2026 The Further Company. All rights reserved.</div>
+  </footer>
+</body>
+</html>
