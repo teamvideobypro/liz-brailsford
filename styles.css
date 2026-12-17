@@ -3,16 +3,16 @@
    ========================================================================== */
 
 :root {
-  --bg-ivory: #F8F6F2;
-  --bg-stone: #EDEAE3;
-  --bg-sage: #DCE2DC;
-  --bg-forest: #183D33;
-  --bg-footer: #181715;
-  --text-dark: #1C1B19;
-  --text-muted: #57534E;
-  --text-light: #F8F6F2;
-  --accent: #7A624D;
-  --border-hairline: rgba(28, 27, 25, 0.14);
+  --bg-ivory: #F7F6F2;
+  --bg-stone: #ECEAE4;
+  --bg-sage: #E4E7EB;
+  --bg-forest: #16222E;
+  --bg-footer: #111922;
+  --text-dark: #16222E;
+  --text-muted: #4E5861;
+  --text-light: #F7F6F2;
+  --accent: #D98A2B;
+  --border-hairline: rgba(22, 34, 46, 0.14);
   --font-heading: 'Cormorant Garamond', Georgia, serif;
   --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
   --container-max: 1200px;
@@ -62,7 +62,24 @@ img { display: block; max-width: 100%; }
   border: 1px solid transparent; border-radius: 0; cursor: pointer; transition: all 200ms ease;
 }
 .btn-dark { background: var(--text-dark); color: var(--text-light); }
-.btn-dark:hover { background: var(--bg-forest); }
+.accent-rule {
+  width: 48px;
+  height: 2px;
+  background: var(--accent);
+  margin-bottom: 1rem;
+}
+.tagline-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-dark);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 4px;
+  margin-bottom: 1.25rem;
+}
+.btn-dark:hover { background: var(--bg-forest); border-color: var(--accent); }
 .btn-light { background: var(--text-light); color: var(--text-dark); }
 .btn-light:hover { background: transparent; color: var(--text-light); border-color: var(--text-light); }
 .btn-outline-light { background: transparent; color: var(--text-light); border-color: rgba(248, 246, 242, 0.45); }
