@@ -222,3 +222,11 @@ img { display: block; max-width: 100%; }
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* Executive FAQ Accordion */
+.faq-accordion { display: grid; gap: 1rem; }
+.faq-item { background: #FFFFFF; border: 1px solid var(--border-hairline); padding: 1.25rem 1.5rem; }
+.faq-item summary { font-family: var(--font-heading); font-size: 22px; font-weight: 500; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+.faq-item summary::after { content: '+'; font-size: 22px; color: var(--accent); }
+.faq-item[open] summary::after { content: '−'; }
+.faq-item p { margin: 1rem 0 0; }
