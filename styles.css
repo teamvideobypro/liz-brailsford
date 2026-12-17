@@ -241,3 +241,26 @@ img { display: block; max-width: 100%; }
   color: var(--accent);
   margin-bottom: 0.5rem;
 }
+
+/* Ceovanta Layout Architecture */
+.ceo-hero { position: relative; min-height: 78vh; display: flex; align-items: flex-end; padding-block: 5rem; overflow: hidden; background: var(--bg-forest); }
+.ceo-hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+.ceo-hero-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(26,54,45,0.25) 0%, rgba(22,34,46,0.88) 100%); }
+.ceo-hero-content { position: relative; z-index: 2; }
+
+.ceo-four-band { background: var(--bg-forest); color: #FFFFFF; padding-block: clamp(4rem, 7vw, 6rem); }
+.ceo-four-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1.5rem; margin-bottom: 3rem; padding-bottom: 2rem; border-bottom: 1px solid rgba(255,255,255,0.16); }
+.ceo-four-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+.ceo-four-num { display: block; font-size: 32px; font-weight: 600; color: var(--accent); margin-bottom: 0.75rem; }
+.ceo-four-item h3 { font-size: 20px; font-weight: 600; margin: 0 0 0.5rem; }
+.ceo-four-item p { font-size: 15px; color: rgba(255,255,255,0.82); margin: 0; }
+
+.ceo-faq-split { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 3.5rem; align-items: start; }
+
+@media (max-width: 960px) {
+  .ceo-four-grid { grid-template-columns: repeat(2, 1fr); }
+  .ceo-faq-split { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .ceo-four-grid { grid-template-columns: 1fr; }
+}
