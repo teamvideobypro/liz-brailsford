@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Further Company | Growthcraft-Style Preview — Liz Brailsford</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F7F5F0;
+      --bg-sand: #EFECE4;
+      --ink: #161A18;
+      --muted: #5A5E5B;
+      --forest: #1A362D;
+      --amber: #D98A2B;
+      --border: rgba(22, 26, 24, 0.14);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Manrope', sans-serif; font-size: 16px; line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1180px; margin: 0 auto; padding-inline: 1.5rem; }
+
+    /* Sticky Header */
+    .gc-header { position: sticky; top: 0; z-index: 100; background: rgba(247,245,240,0.95); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .gc-nav-inner { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: 1rem; }
+    .gc-brand { font-family: 'Instrument Serif', serif; font-size: 24px; letter-spacing: 0.02em; }
+    .gc-links { display: flex; gap: 2rem; font-size: 14px; color: var(--muted); }
+    .gc-links a:hover { color: var(--ink); }
+    .gc-btn-dark { display: inline-flex; align-items: center; justify-content: center; background: var(--forest); color: #FFF; padding: 0.75rem 1.4rem; border-radius: 4px; font-size: 14px; font-weight: 600; }
+    .gc-btn-light { display: inline-flex; align-items: center; justify-content: center; background: #FFF; color: var(--ink); border: 1px solid var(--border); padding: 0.75rem 1.4rem; border-radius: 4px; font-size: 14px; font-weight: 600; }
+
+    /* Hero */
+    .gc-hero { padding-block: 4.5rem; border-bottom: 1px solid var(--border); }
+    .gc-hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 3.5rem; align-items: center; }
+    .gc-eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--amber); margin: 0 0 1rem; }
+    .gc-h1 { font-family: 'Instrument Serif', serif; font-size: clamp(3rem, 5.2vw, 4.5rem); font-weight: 400; line-height: 1.02; margin: 0 0 1.25rem; }
+    .gc-sub { color: var(--muted); font-size: 17px; max-width: 52ch; margin: 0 0 2rem; }
+    .gc-ctas { display: flex; flex-wrap: wrap; gap: 0.875rem; margin-bottom: 2.5rem; }
+    .gc-trust { font-size: 12px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); border-top: 1px solid var(--border); padding-top: 1.25rem; }
+    .gc-portrait { width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: top center; border-radius: 4px; }
+
+    /* Sections */
+    .gc-sec { padding-block: 5rem; border-bottom: 1px solid var(--border); }
+    .gc-sec--sand { background: var(--bg-sand); }
+    .gc-sec-head { text-align: center; max-width: 680px; margin: 0 auto 3.5rem; }
+    .gc-rule { width: 40px; height: 2px; background: var(--amber); margin: 0 auto 1rem; }
+    .gc-h2 { font-family: 'Instrument Serif', serif; font-size: clamp(2.25rem, 3.6vw, 3.25rem); font-weight: 400; line-height: 1.1; margin: 0 0 1rem; }
+
+    /* 2-Col Problem/Solution */
+    .gc-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+    .gc-col-rule { border-left: 2px solid var(--forest); padding-left: 1.5rem; }
+    .gc-col-rule h3 { font-family: 'Instrument Serif', serif; font-size: 28px; font-weight: 400; margin: 0 0 0.75rem; }
+
+    /* 3-Col Ghosted Numerals */
+    .gc-three-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+    .gc-ghost-num { font-family: 'Instrument Serif', serif; font-size: 56px; color: rgba(26, 54, 45, 0.22); line-height: 1; display: block; margin-bottom: 0.75rem; }
+    .gc-three-col h3 { font-family: 'Instrument Serif', serif; font-size: 28px; font-weight: 400; margin: 0 0 0.5rem; }
+
+    /* Stacked Process Rows */
+    .gc-row { display: grid; grid-template-columns: 80px 1fr 1.4fr; gap: 1.5rem; align-items: baseline; padding-block: 1.75rem; border-top: 1px solid var(--border); }
+    .gc-row-num { font-family: 'Instrument Serif', serif; font-size: 28px; color: var(--amber); }
+    .gc-row h3 { font-family: 'Instrument Serif', serif; font-size: 26px; font-weight: 400; margin: 0; }
+
+    /* Testimonial Quote */
+    .gc-quote-box { max-width: 860px; margin: 0 auto; text-align: center; }
+    .gc-quote { font-family: 'Instrument Serif', serif; font-style: italic; font-size: clamp(1.75rem, 2.8vw, 2.35rem); line-height: 1.3; margin: 0 0 1.25rem; }
+
+    /* Engagement Cards */
+    .gc-opt-card { background: #FFFFFF; border: 1px solid var(--border); padding: 2.25rem; border-radius: 4px; }
+    .gc-opt-card h3 { font-family: 'Instrument Serif', serif; font-size: 28px; font-weight: 400; margin: 0 0 0.5rem; }
+    .gc-opt-list { margin: 1.25rem 0 0; padding: 1.25rem 0 0 1.15rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 15px; }
+    .gc-opt-list li { margin-bottom: 0.45rem; }
+
+    /* FAQ */
+    .gc-faq-wrap { max-width: 820px; margin: 0 auto; }
+    .gc-faq-item { border-bottom: 1px solid var(--border); padding-block: 1.25rem; }
+    .gc-faq-item summary { font-size: 18px; font-weight: 600; cursor: pointer; list-style: none; display: flex; justify-content: space-between; }
+    .gc-faq-item p { margin: 0.75rem 0 0; color: var(--muted); }
+
+    /* Framed CTA Box */
+    .gc-cta-box { background: var(--forest); color: #FFF; padding: 4rem 2.5rem; text-align: center; border-radius: 4px; }
+    .gc-cta-box .gc-h2 { color: #FFF; }
+
+    /* Footer */
+    .gc-footer { padding: 4rem 0 2rem; font-size: 14px; color: var(--muted); }
+    .gc-footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 2rem; padding-bottom: 2.5rem; border-bottom: 1px solid var(--border); }
+    .gc-footer a { display: block; margin-bottom: 0.4rem; }
+
+    @media (max-width: 960px) {
+      .gc-links { display: none; }
+      .gc-hero-grid, .gc-two-col, .gc-three-col, .gc-row, .gc-footer-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="gc-header">
+    <div class="container gc-nav-inner">
+      <a href="index.html" class="gc-brand">The Further Company</a>
+      <nav class="gc-links">
+        <a href="#framework">Framework</a>
+        <a href="#process">Approach</a>
+        <a href="#engagements">Engagements</a>
+        <a href="#faq">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html#booking" class="gc-btn-dark">Book a Consultation</a>
+    </div>
+  </header>
+
+  <section class="gc-hero">
+    <div class="container gc-hero-grid">
+      <div>
+        <p class="gc-eyebrow">A human accelerator company. Go further.</p>
+        <h1 class="gc-h1">Turn leadership clarity into lasting business outcomes.</h1>
+        <p class="gc-sub">
+          <strong>Liz Brailsford — Founder, Principal &amp; Keynote Speaker.</strong><br />
+          Partnering with CEOs, C-suite executives, high-potential senior leaders, and HR teams at mid-market companies ($10M–$1B) and nonprofits.
+        </p>
+        <div class="gc-ctas">
+          <a href="contact.html#booking" class="gc-btn-dark">Book a Consultation &rarr;</a>
+          <a href="#engagements" class="gc-btn-light">Explore Services</a>
+        </div>
+        <div class="gc-trust">
+          Charlotte, NC &bull; Partner Globally &bull; Executive Coaching, Team Coaching &amp; Keynote Speaking
+        </div>
+      </div>
+      <div>
+        <img src="assets/liz-portrait.jpg" alt="Liz Brailsford" class="gc-portrait" />
+      </div>
+    </div>
+  </section>
+
+  <section class="gc-sec">
+    <div class="container">
+      <div class="gc-sec-head">
+        <div class="gc-rule"></div>
+        <p class="gc-eyebrow">Why Growth Stalls</p>
+        <h2 class="gc-h2">Coaching vs. Traditional Consulting</h2>
+      </div>
+      <div class="gc-two-col">
+        <div class="gc-col-rule">
+          <h3>The Friction</h3>
+          <p style="color:var(--muted);">Senior leaders face stalled promotions, team culture friction, burnout, difficult employee conversations, and unplanned transitions—while traditional consulting hands over external playbooks.</p>
+        </div>
+        <div class="gc-col-rule">
+          <h3>The Solution</h3>
+          <p style="color:var(--muted);">Our executive coaching draws authentic answers out of leaders to build internal capability, sharper judgment, and measurable business bottom-line outcomes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gc-sec gc-sec--sand" id="framework">
+    <div class="container">
+      <div class="gc-sec-head">
+        <div class="gc-rule"></div>
+        <p class="gc-eyebrow">The Framework</p>
+        <h2 class="gc-h2">Three pillars of executive acceleration</h2>
+      </div>
+      <div class="gc-three-col">
+        <div>
+          <span class="gc-ghost-num">01</span>
+          <h3>Executive Clarity</h3>
+          <p style="color:var(--muted);">Stepping out of reactivity into intentional, high-stakes decision making for CEOs and C-suite leaders.</p>
+        </div>
+        <div>
+          <span class="gc-ghost-num">02</span>
+          <h3>Team Alignment</h3>
+          <p style="color:var(--muted);">Resolving interpersonal friction and aligning leadership teams around shared organizational outcomes.</p>
+        </div>
+        <div>
+          <span class="gc-ghost-num">03</span>
+          <h3>Keynote Impact</h3>
+          <p style="color:var(--muted);">Energizing board retreats, annual retreats, and conferences so audiences leave inspired and determined.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gc-sec" id="process">
+    <div class="container">
+      <div class="gc-sec-head">
+        <div class="gc-rule"></div>
+        <p class="gc-eyebrow">How We Work</p>
+        <h2 class="gc-h2">A grounded, outcome-driven process</h2>
+      </div>
+      <div class="gc-row">
+        <span class="gc-row-num">01</span>
+        <h3>Discovery &amp; Alignment</h3>
+        <p style="color:var(--muted); margin:0;">Clarifying organizational goals, leadership challenges, and measurable business outcomes.</p>
+      </div>
+      <div class="gc-row">
+        <span class="gc-row-num">02</span>
+        <h3>6- &amp; 12-Month Advisory</h3>
+        <p style="color:var(--muted); margin:0;">Structured 1-on-1 executive coaching and team coaching with candid, confidential dialogue.</p>
+      </div>
+      <div class="gc-row">
+        <span class="gc-row-num">03</span>
+        <h3>Workshops &amp; Keynotes</h3>
+        <p style="color:var(--muted); margin:0;">45–60 minute keynotes and half-day to 3-day leadership retreats tailored to your organization.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="gc-sec gc-sec--sand">
+    <div class="container gc-quote-box">
+      <p class="gc-eyebrow">Client Impact</p>
+      <blockquote class="gc-quote">
+        “In every session, Liz was a brilliant listening board, asking probing questions that pushed me to clarify my vision and step into my full potential.”
+      </blockquote>
+      <p style="font-size:14px; color:var(--muted);"><strong>COO</strong> — Human Capital Consulting Firm</p>
+    </div>
+  </section>
+
+  <section class="gc-sec" id="engagements">
+    <div class="container">
+      <div class="gc-sec-head">
+        <div class="gc-rule"></div>
+        <p class="gc-eyebrow">Engagement Options</p>
+        <h2 class="gc-h2">Structured for business outcomes</h2>
+      </div>
+      <div class="gc-three-col">
+        <div class="gc-opt-card">
+          <h3>1-on-1 Executive Coaching</h3>
+          <p style="color:var(--muted); font-size:15px;">6-month and 12-month packages for CEOs and senior leaders.</p>
+          <ul class="gc-opt-list">
+            <li>Executive presence &amp; clarity</li>
+            <li>Navigating pivots &amp; promotions</li>
+            <li>Burnout &amp; overwhelm recovery</li>
+          </ul>
+        </div>
+        <div class="gc-opt-card">
+          <h3>Team Coaching &amp; Workshops</h3>
+          <p style="color:var(--muted); font-size:15px;">Half-day, 1-day, 2-day, and 3-day leadership programs.</p>
+          <ul class="gc-opt-list">
+            <li>Team culture &amp; alignment</li>
+            <li>Difficult conversations</li>
+            <li>HR &amp; executive team offsites</li>
+          </ul>
+        </div>
+        <div class="gc-opt-card">
+          <h3>Keynote Speaking</h3>
+          <p style="color:var(--muted); font-size:15px;">45–60 min keynotes for board &amp; annual retreats.</p>
+          <ul class="gc-opt-list">
+            <li>Authentic leadership &amp; purpose</li>
+            <li>Leading through uncertainty</li>
+            <li>Sustainable high performance</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gc-sec" id="faq">
+    <div class="container gc-faq-wrap">
+      <div class="gc-sec-head">
+        <div class="gc-rule"></div>
+        <p class="gc-eyebrow">Common Questions</p>
+        <h2 class="gc-h2">Executive FAQ</h2>
+      </div>
+      <details class="gc-faq-item" open>
+        <summary>What is the difference between Executive Coaching and Consulting?</summary>
+        <p>Unlike traditional consulting that prescribes external reports, our executive coaching draws authentic answers out of leaders to build internal capability and measurable business outcomes.</p>
+      </details>
+      <details class="gc-faq-item">
+        <summary>Who are your ideal clients and organizations?</summary>
+        <p>Mid-market companies ($10M–$1B), medium-to-large nonprofits, CEOs, C-suite executives, high-potential senior leaders, and HR or event leaders.</p>
+      </details>
+      <details class="gc-faq-item">
+        <summary>How are your coaching engagements structured?</summary>
+        <p>Outcome-focused 6-month and 12-month 1-on-1 packages, Team Coaching, and half-day to 3-day Leadership Workshops &amp; Retreats.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="gc-sec">
+    <div class="container">
+      <div class="gc-cta-box">
+        <p class="gc-eyebrow" style="color:var(--amber);">Start the Conversation</p>
+        <h2 class="gc-h2">Ready to go further?</h2>
+        <p style="color:rgba(255,255,255,0.85); max-width:52ch; margin:0 auto 2rem;">
+          Book a complimentary discovery consultation with Liz Brailsford — Founder, Principal &amp; Keynote Speaker.
+        </p>
+        <a href="contact.html#booking" class="gc-btn-light">Book a Consultation &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="gc-footer">
+    <div class="container gc-footer-grid">
+      <div>
+        <strong style="color:var(--ink); display:block; margin-bottom:0.5rem;">THE FURTHER COMPANY</strong>
+        <p style="margin:0 0 0.5rem;">A human accelerator company. Go further.</p>
+        <p style="margin:0;">Charlotte, NC &bull; Partner Globally &bull; liz@thefurthercompany.com</p>
+      </div>
+      <div>
+        <strong style="color:var(--ink); display:block; margin-bottom:0.5rem;">Navigation</strong>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="speaking.html">Speaking</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <strong style="color:var(--ink); display:block; margin-bottom:0.5rem;">Credentials</strong>
+        <p style="margin:0;">Executive Coaching Certification &amp; Credential ID: [Insert Credential #]</p>
+      </div>
+    </div>
+    <div class="container" style="padding-top:1.5rem;">
+      &copy; 2026 The Further Company. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>
